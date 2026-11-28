@@ -9,12 +9,12 @@
    "en_stock": 67
   },
   "amigo": {
-   "sitemap": 313,
-   "agregados": 188,
+   "sitemap": 325,
+   "agregados": 193,
    "sin_leer": 0,
    "otros": 1,
-   "total": 312,
-   "en_stock": 295
+   "total": 324,
+   "en_stock": 305
   },
   "jm": {
    "sitemap": 46,
@@ -24,31 +24,31 @@
    "en_stock": 27
   },
   "club": {
-   "sitemap": 1440,
+   "sitemap": 1438,
    "agregados": 718,
-   "sin_leer": 6,
+   "sin_leer": 0,
    "otros": 0,
    "total": 1438,
    "en_stock": 1416
   },
   "express": {
-   "sitemap": 3808,
+   "sitemap": 3813,
    "agregados": 815,
    "sin_leer": 1,
    "otros": 1,
    "total": 3811,
-   "en_stock": 2102
+   "en_stock": 2130
   },
   "retro": {
-   "sitemap": 1699,
-   "agregados": 1083,
+   "sitemap": 1700,
+   "agregados": 1087,
    "sin_leer": 0,
-   "otros": 121,
-   "total": 1579,
-   "en_stock": 1579
+   "otros": 118,
+   "total": 1585,
+   "en_stock": 1585
   }
  },
- "updated": "2026-11-28T00:46:33+00:00",
+ "updated": "2026-11-28T16:42:46+00:00",
  "stores": [
   {
    "id": "akiba",
@@ -2070,6 +2070,36 @@
   },
   {
    "s": "amigo",
+   "n": "Faltal Fury 2 - Gameboy",
+   "p": "Game Boy",
+   "c": "Juegos",
+   "pr": 50000.0,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.tiendadeamigo.com.ar/videojuegos/gameboy/faltal-fury-2-gameboy"
+  },
+  {
+   "s": "amigo",
+   "n": "Dragon Quest Monsters 2 - Gameboy Color",
+   "p": "Game Boy",
+   "c": "Juegos",
+   "pr": 30000.0,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.tiendadeamigo.com.ar/videojuegos/gameboy/dragon-quest-monsters-2-gameboy-color"
+  },
+  {
+   "s": "amigo",
+   "n": "Zelda Oracle of Ages - Gameboy Color",
+   "p": "Game Boy",
+   "c": "Juegos",
+   "pr": 60000.0,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.tiendadeamigo.com.ar/videojuegos/gameboy/zelda-oracle-of-ages-gameboy-color"
+  },
+  {
+   "s": "amigo",
    "n": "Tamagotchi 2",
    "p": "Game Boy",
    "c": "Juegos",
@@ -2160,36 +2190,6 @@
   },
   {
    "s": "amigo",
-   "n": "Super Mario Land 3: Wario Land - Gameboy",
-   "p": "Game Boy",
-   "c": "Juegos",
-   "pr": 50000.0,
-   "tr": null,
-   "st": 1,
-   "u": "https://www.tiendadeamigo.com.ar/videojuegos/gameboy/super-mario-land-3-wario-land-gameboy"
-  },
-  {
-   "s": "amigo",
-   "n": "Gameboy Gallery (Usado) - Gameboy",
-   "p": "Game Boy",
-   "c": "Juegos",
-   "pr": 50000.0,
-   "tr": null,
-   "st": 1,
-   "u": "https://www.tiendadeamigo.com.ar/videojuegos/gameboy/gameboy-gallery-usado-gameboy"
-  },
-  {
-   "s": "amigo",
-   "n": "Power Pro Kun Pocket 2 (Usado) - Gameboy Color",
-   "p": "Game Boy",
-   "c": "Juegos",
-   "pr": 60000.0,
-   "tr": null,
-   "st": 1,
-   "u": "https://www.tiendadeamigo.com.ar/videojuegos/gameboy/power-pro-kun-pocket-2-usado-gameboy-color"
-  },
-  {
-   "s": "amigo",
    "n": "Bird Week - Famicom",
    "p": "Famicom",
    "c": "Juegos",
@@ -2265,7 +2265,7 @@
    "c": "Juegos",
    "pr": 20000.0,
    "tr": null,
-   "st": 1,
+   "st": 0,
    "u": "https://www.tiendadeamigo.com.ar/videojuegos/famicom/binary-land-famicom"
   },
   {
@@ -2275,7 +2275,7 @@
    "c": "Juegos",
    "pr": 50000.0,
    "tr": null,
-   "st": 1,
+   "st": 0,
    "u": "https://www.tiendadeamigo.com.ar/videojuegos/famicom/ice-climber-famicom"
   },
   {
@@ -2410,6 +2410,16 @@
   },
   {
    "s": "amigo",
+   "n": "Super Gameboy - Super Famicom",
+   "p": "Super Famicom",
+   "c": "Juegos",
+   "pr": 70000.0,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.tiendadeamigo.com.ar/videojuegos/super-famicom/super-gameboy-super-famicom"
+  },
+  {
+   "s": "amigo",
    "n": "Super Famista 3 - Super Famicom",
    "p": "Super Famicom",
    "c": "Juegos",
@@ -2420,13 +2430,13 @@
   },
   {
    "s": "amigo",
-   "n": "Jikkyou Powerful Pro Yakyu 2 - Super Famicom",
-   "p": "Super Famicom",
+   "n": "You re Under Arrest (Edición Limitada) - PS1",
+   "p": "PS1",
    "c": "Juegos",
-   "pr": 25000.0,
+   "pr": 120000.0,
    "tr": null,
    "st": 1,
-   "u": "https://www.tiendadeamigo.com.ar/videojuegos/super-famicom/jikkyou-powerful-pro-yakyu-2-super-famicom"
+   "u": "https://www.tiendadeamigo.com.ar/videojuegos/playstation-1/you-re-under-arrest-edicion-limitada-ps1"
   },
   {
    "s": "amigo",
@@ -2537,16 +2547,6 @@
    "tr": null,
    "st": 1,
    "u": "https://www.tiendadeamigo.com.ar/videojuegos/playstation-1/battle-arena-toshinden-2-usado-ps1"
-  },
-  {
-   "s": "amigo",
-   "n": "Battle Arena Toshinden (Usado) - PS1",
-   "p": "PS1",
-   "c": "Juegos",
-   "pr": 60000.0,
-   "tr": null,
-   "st": 1,
-   "u": "https://www.tiendadeamigo.com.ar/videojuegos/playstation-1/battle-arena-toshinden-usado-ps1"
   },
   {
    "s": "amigo",
@@ -2730,6 +2730,66 @@
   },
   {
    "s": "amigo",
+   "n": "Yoshi s Story - N64",
+   "p": "N64",
+   "c": "Juegos",
+   "pr": 60000.0,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.tiendadeamigo.com.ar/videojuegos/nintendo-64/yoshi-s-story-n64"
+  },
+  {
+   "s": "amigo",
+   "n": "Mario Tennis - N64",
+   "p": "N64",
+   "c": "Juegos",
+   "pr": 50000.0,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.tiendadeamigo.com.ar/videojuegos/nintendo-64/mario-tennis-n64"
+  },
+  {
+   "s": "amigo",
+   "n": "Zelda Ocarina of Time - N64",
+   "p": "N64",
+   "c": "Juegos",
+   "pr": 80000.0,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.tiendadeamigo.com.ar/videojuegos/nintendo-64/zelda-ocarina-of-time-n64"
+  },
+  {
+   "s": "amigo",
+   "n": "Paper Mario (Mario Story) - N64",
+   "p": "N64",
+   "c": "Juegos",
+   "pr": 50000.0,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.tiendadeamigo.com.ar/videojuegos/nintendo-64/paper-mario-mario-story-n64"
+  },
+  {
+   "s": "amigo",
+   "n": "Kirby 64 - N64",
+   "p": "N64",
+   "c": "Juegos",
+   "pr": 60000.0,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.tiendadeamigo.com.ar/videojuegos/nintendo-64/kirby-64-n64"
+  },
+  {
+   "s": "amigo",
+   "n": "F-Zero X - N64",
+   "p": "N64",
+   "c": "Juegos",
+   "pr": 70000.0,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.tiendadeamigo.com.ar/videojuegos/nintendo-64/f-zero-x-n64"
+  },
+  {
+   "s": "amigo",
    "n": "Doraemon Nobita to Mittsu no seireiseki - N64 (Usado)",
    "p": "N64",
    "c": "Juegos",
@@ -2797,6 +2857,16 @@
    "tr": null,
    "st": 1,
    "u": "https://www.tiendadeamigo.com.ar/videojuegos/sega-saturn/sakura-wars-teigeki-graph-saturn-usado"
+  },
+  {
+   "s": "amigo",
+   "n": "Tennis / Baseball - Famicom Disk System",
+   "p": "Disk System",
+   "c": "Juegos",
+   "pr": 80000.0,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.tiendadeamigo.com.ar/videojuegos/disk-system/tennis-baseball-famicom-disk-system"
   },
   {
    "s": "amigo",
@@ -3310,6 +3380,61 @@
   },
   {
    "s": "amigo",
+   "n": "Rockman 2 - Famicom",
+   "p": "Famicom",
+   "c": "Juegos",
+   "pr": 60000.0,
+   "tr": null,
+   "st": 1,
+   "u": "https://tiendadeamigo.com.ar/videojuegos/famicom/rockman-2-famicom",
+   "t": "2026-11-28"
+  },
+  {
+   "s": "amigo",
+   "n": "Saint Seiya Ougon Densetsu Kanketsu Hen - Famicom",
+   "p": "Famicom",
+   "c": "Juegos",
+   "pr": 50000.0,
+   "tr": null,
+   "st": 1,
+   "u": "https://tiendadeamigo.com.ar/videojuegos/famicom/saint-seiya-ougon-densetsu-kanketsu-hen-famicom",
+   "t": "2026-11-28"
+  },
+  {
+   "s": "amigo",
+   "n": "Saint Seiya Ougon Densetsu - Famicom",
+   "p": "Famicom",
+   "c": "Juegos",
+   "pr": 50000.0,
+   "tr": null,
+   "st": 1,
+   "u": "https://tiendadeamigo.com.ar/videojuegos/famicom/saint-seiya-ougon-densetsu-famicom",
+   "t": "2026-11-28"
+  },
+  {
+   "s": "amigo",
+   "n": "Final Fantasy III - Famicom",
+   "p": "Famicom",
+   "c": "Juegos",
+   "pr": 50000.0,
+   "tr": null,
+   "st": 1,
+   "u": "https://tiendadeamigo.com.ar/videojuegos/famicom/final-fantasy-iii-famicom",
+   "t": "2026-11-28"
+  },
+  {
+   "s": "amigo",
+   "n": "Final Fantasy - Famicom",
+   "p": "Famicom",
+   "c": "Juegos",
+   "pr": 50000.0,
+   "tr": null,
+   "st": 1,
+   "u": "https://tiendadeamigo.com.ar/videojuegos/famicom/final-fantasy-famicom",
+   "t": "2026-11-28"
+  },
+  {
+   "s": "amigo",
    "n": "Super Mario Bros 3 - Famicom",
    "p": "Famicom",
    "c": "Juegos",
@@ -3702,6 +3827,17 @@
    "tr": null,
    "st": 1,
    "u": "https://tiendadeamigo.com.ar/videojuegos/famicom/popeye-famicom",
+   "t": "2026-11-28"
+  },
+  {
+   "s": "amigo",
+   "n": "Mario Bros - Famicom",
+   "p": "Famicom",
+   "c": "Juegos",
+   "pr": 40000.0,
+   "tr": null,
+   "st": 1,
+   "u": "https://tiendadeamigo.com.ar/videojuegos/famicom/mario-bros-famicom",
    "t": "2026-11-28"
   },
   {
@@ -4487,6 +4623,17 @@
   },
   {
    "s": "amigo",
+   "n": "Wild Arms - PS1 (Usado)",
+   "p": "PS1",
+   "c": "Juegos",
+   "pr": 70000.0,
+   "tr": null,
+   "st": 1,
+   "u": "https://tiendadeamigo.com.ar/videojuegos/playstation-1/wild-arms-ps1-usado",
+   "t": "2026-11-28"
+  },
+  {
+   "s": "amigo",
    "n": "Block Kuzushi - Gameboy (Usado)",
    "p": "Game Boy",
    "c": "Juegos",
@@ -4652,6 +4799,39 @@
   },
   {
    "s": "amigo",
+   "n": "Nobunaga Hiroku (Superlite 1500) - PS1 (Usado)",
+   "p": "PS1",
+   "c": "Juegos",
+   "pr": 15000.0,
+   "tr": null,
+   "st": 1,
+   "u": "https://tiendadeamigo.com.ar/videojuegos/playstation-1/nobunaga-hiroku-superlite-1500-ps1-usado",
+   "t": "2026-11-28"
+  },
+  {
+   "s": "amigo",
+   "n": "SD Gundam G Century - PS1 (Usado)",
+   "p": "PS1",
+   "c": "Juegos",
+   "pr": 60000.0,
+   "tr": null,
+   "st": 1,
+   "u": "https://tiendadeamigo.com.ar/videojuegos/playstation-1/sd-gundam-g-century-ps1-usado",
+   "t": "2026-11-28"
+  },
+  {
+   "s": "amigo",
+   "n": "SD Gundam G Generation - PS1 (Usado)",
+   "p": "PS1",
+   "c": "Juegos",
+   "pr": 70000.0,
+   "tr": null,
+   "st": 1,
+   "u": "https://tiendadeamigo.com.ar/videojuegos/playstation-1/sd-gundam-g-generation-ps1-usado",
+   "t": "2026-11-28"
+  },
+  {
+   "s": "amigo",
    "n": "Ganbare pennant race -Famicom (Usado)",
    "p": "Famicom",
    "c": "Juegos",
@@ -4659,6 +4839,17 @@
    "tr": null,
    "st": 1,
    "u": "https://tiendadeamigo.com.ar/videojuegos/famicom/ganbare-pennant-race-famicom-usado",
+   "t": "2026-11-28"
+  },
+  {
+   "s": "amigo",
+   "n": "Jumbo - PS1 (Usado)",
+   "p": "PS1",
+   "c": "Juegos",
+   "pr": 30000.0,
+   "tr": null,
+   "st": 1,
+   "u": "https://tiendadeamigo.com.ar/videojuegos/playstation-1/jumbo-ps1-usado",
    "t": "2026-11-28"
   },
   {
@@ -5257,123 +5448,57 @@
   },
   {
    "s": "amigo",
-   "n": "Rockman 2 - Famicom",
-   "p": "Famicom",
+   "n": "Jikkyou Powerful Pro Yakyu 2 - Super Famicom",
+   "p": "Super Famicom",
    "c": "Juegos",
-   "pr": 60000.0,
+   "pr": 25000.0,
    "tr": null,
    "st": 1,
-   "u": "https://tiendadeamigo.com.ar/videojuegos/famicom/rockman-2-famicom",
+   "u": "https://tiendadeamigo.com.ar/videojuegos/super-famicom/jikkyou-powerful-pro-yakyu-2-super-famicom",
    "t": "2026-11-28"
   },
   {
    "s": "amigo",
-   "n": "Saint Seiya Ougon Densetsu Kanketsu Hen - Famicom",
-   "p": "Famicom",
-   "c": "Juegos",
-   "pr": 50000.0,
-   "tr": null,
-   "st": 1,
-   "u": "https://tiendadeamigo.com.ar/videojuegos/famicom/saint-seiya-ougon-densetsu-kanketsu-hen-famicom",
-   "t": "2026-11-28"
-  },
-  {
-   "s": "amigo",
-   "n": "Saint Seiya Ougon Densetsu - Famicom",
-   "p": "Famicom",
-   "c": "Juegos",
-   "pr": 50000.0,
-   "tr": null,
-   "st": 1,
-   "u": "https://tiendadeamigo.com.ar/videojuegos/famicom/saint-seiya-ougon-densetsu-famicom",
-   "t": "2026-11-28"
-  },
-  {
-   "s": "amigo",
-   "n": "Final Fantasy III - Famicom",
-   "p": "Famicom",
-   "c": "Juegos",
-   "pr": 50000.0,
-   "tr": null,
-   "st": 1,
-   "u": "https://tiendadeamigo.com.ar/videojuegos/famicom/final-fantasy-iii-famicom",
-   "t": "2026-11-28"
-  },
-  {
-   "s": "amigo",
-   "n": "Final Fantasy - Famicom",
-   "p": "Famicom",
-   "c": "Juegos",
-   "pr": 50000.0,
-   "tr": null,
-   "st": 1,
-   "u": "https://tiendadeamigo.com.ar/videojuegos/famicom/final-fantasy-famicom",
-   "t": "2026-11-28"
-  },
-  {
-   "s": "amigo",
-   "n": "Mario Bros - Famicom",
-   "p": "Famicom",
-   "c": "Juegos",
-   "pr": 40000.0,
-   "tr": null,
-   "st": 1,
-   "u": "https://tiendadeamigo.com.ar/videojuegos/famicom/mario-bros-famicom",
-   "t": "2026-11-28"
-  },
-  {
-   "s": "amigo",
-   "n": "Wild Arms - PS1 (Usado)",
-   "p": "PS1",
-   "c": "Juegos",
-   "pr": 70000.0,
-   "tr": null,
-   "st": 1,
-   "u": "https://tiendadeamigo.com.ar/videojuegos/playstation-1/wild-arms-ps1-usado",
-   "t": "2026-11-28"
-  },
-  {
-   "s": "amigo",
-   "n": "Nobunaga Hiroku (Superlite 1500) - PS1 (Usado)",
-   "p": "PS1",
-   "c": "Juegos",
-   "pr": 15000.0,
-   "tr": null,
-   "st": 1,
-   "u": "https://tiendadeamigo.com.ar/videojuegos/playstation-1/nobunaga-hiroku-superlite-1500-ps1-usado",
-   "t": "2026-11-28"
-  },
-  {
-   "s": "amigo",
-   "n": "SD Gundam G Century - PS1 (Usado)",
+   "n": "Battle Arena Toshinden (Usado) - PS1",
    "p": "PS1",
    "c": "Juegos",
    "pr": 60000.0,
    "tr": null,
    "st": 1,
-   "u": "https://tiendadeamigo.com.ar/videojuegos/playstation-1/sd-gundam-g-century-ps1-usado",
+   "u": "https://tiendadeamigo.com.ar/videojuegos/playstation-1/battle-arena-toshinden-usado-ps1",
    "t": "2026-11-28"
   },
   {
    "s": "amigo",
-   "n": "SD Gundam G Generation - PS1 (Usado)",
-   "p": "PS1",
+   "n": "Super Mario Land 3: Wario Land - Gameboy",
+   "p": "Game Boy",
    "c": "Juegos",
-   "pr": 70000.0,
+   "pr": 50000.0,
    "tr": null,
    "st": 1,
-   "u": "https://tiendadeamigo.com.ar/videojuegos/playstation-1/sd-gundam-g-generation-ps1-usado",
+   "u": "https://tiendadeamigo.com.ar/videojuegos/gameboy/super-mario-land-3-wario-land-gameboy",
    "t": "2026-11-28"
   },
   {
    "s": "amigo",
-   "n": "Jumbo - PS1 (Usado)",
-   "p": "PS1",
+   "n": "Gameboy Gallery (Usado) - Gameboy",
+   "p": "Game Boy",
    "c": "Juegos",
-   "pr": 30000.0,
+   "pr": 50000.0,
    "tr": null,
    "st": 1,
-   "u": "https://tiendadeamigo.com.ar/videojuegos/playstation-1/jumbo-ps1-usado",
+   "u": "https://tiendadeamigo.com.ar/videojuegos/gameboy/gameboy-gallery-usado-gameboy",
+   "t": "2026-11-28"
+  },
+  {
+   "s": "amigo",
+   "n": "Power Pro Kun Pocket 2 (Usado) - Gameboy Color",
+   "p": "Game Boy",
+   "c": "Juegos",
+   "pr": 60000.0,
+   "tr": null,
+   "st": 1,
+   "u": "https://tiendadeamigo.com.ar/videojuegos/gameboy/power-pro-kun-pocket-2-usado-gameboy-color",
    "t": "2026-11-28"
   },
   {
@@ -5384,7 +5509,7 @@
    "pr": 40000.0,
    "tr": null,
    "st": 1,
-   "u": "https://jmjuegos.mitiendanube.com/productos/fallout-new-vegas-ultimate-edition-ps3-con-manual-1n40t/?entry_path=category"
+   "u": "https://jmjuegos.mitiendanube.com/productos/fallout-new-vegas-ultimate-edition-ps3-con-manual-1n40t/"
   },
   {
    "s": "jm",
@@ -5394,7 +5519,7 @@
    "pr": 22000.0,
    "tr": null,
    "st": 1,
-   "u": "https://jmjuegos.mitiendanube.com/productos/gta-iv-xbox-360-con-mapa-y-manual-1drno/?entry_path=category"
+   "u": "https://jmjuegos.mitiendanube.com/productos/gta-iv-xbox-360-con-mapa-y-manual-1drno/"
   },
   {
    "s": "jm",
@@ -5404,7 +5529,7 @@
    "pr": 22000.0,
    "tr": null,
    "st": 1,
-   "u": "https://jmjuegos.mitiendanube.com/productos/red-dead-redemption-undead-nightmare-ps3-sin-manual-1xavh/?entry_path=category"
+   "u": "https://jmjuegos.mitiendanube.com/productos/red-dead-redemption-undead-nightmare-ps3-sin-manual-1xavh/"
   },
   {
    "s": "jm",
@@ -5414,7 +5539,7 @@
    "pr": 35000.0,
    "tr": null,
    "st": 1,
-   "u": "https://jmjuegos.mitiendanube.com/productos/metal-gear-solid-5-the-panthom-pain-ps3-con-mapa-y-manual-1bh7o/?entry_path=category"
+   "u": "https://jmjuegos.mitiendanube.com/productos/metal-gear-solid-5-the-panthom-pain-ps3-con-mapa-y-manual-1bh7o/"
   },
   {
    "s": "jm",
@@ -5424,7 +5549,7 @@
    "pr": 26000.0,
    "tr": null,
    "st": 1,
-   "u": "https://jmjuegos.mitiendanube.com/productos/metal-gear-solid-4-guns-of-the-patriots-ps3-con-manual-ahsbi/?entry_path=category"
+   "u": "https://jmjuegos.mitiendanube.com/productos/metal-gear-solid-4-guns-of-the-patriots-ps3-con-manual-ahsbi/"
   },
   {
    "s": "jm",
@@ -5434,7 +5559,7 @@
    "pr": 40000.0,
    "tr": null,
    "st": 1,
-   "u": "https://jmjuegos.mitiendanube.com/productos/dantes-inferno-ps3-con-manual-xd2ub/?entry_path=category"
+   "u": "https://jmjuegos.mitiendanube.com/productos/dantes-inferno-ps3-con-manual-xd2ub/"
   },
   {
    "s": "jm",
@@ -5444,7 +5569,7 @@
    "pr": 14000.0,
    "tr": null,
    "st": 1,
-   "u": "https://jmjuegos.mitiendanube.com/productos/call-of-duty-ghosts-xbox-360-zja7r/?entry_path=category"
+   "u": "https://jmjuegos.mitiendanube.com/productos/call-of-duty-ghosts-xbox-360-zja7r/"
   },
   {
    "s": "jm",
@@ -5454,7 +5579,7 @@
    "pr": 21000.0,
    "tr": null,
    "st": 1,
-   "u": "https://jmjuegos.mitiendanube.com/productos/deadrising-2-ps3-con-manual-2843w/?entry_path=category"
+   "u": "https://jmjuegos.mitiendanube.com/productos/deadrising-2-ps3-con-manual-2843w/"
   },
   {
    "s": "jm",
@@ -5464,7 +5589,7 @@
    "pr": 30000.0,
    "tr": null,
    "st": 1,
-   "u": "https://jmjuegos.mitiendanube.com/productos/god-of-war-ascension-ps3-con-manual-1nk1i/?entry_path=category"
+   "u": "https://jmjuegos.mitiendanube.com/productos/god-of-war-ascension-ps3-con-manual-1nk1i/"
   },
   {
    "s": "jm",
@@ -5474,7 +5599,7 @@
    "pr": 50000.0,
    "tr": null,
    "st": 1,
-   "u": "https://jmjuegos.mitiendanube.com/productos/the-amazing-spiderman-ps3-con-manual-q2q7r/?entry_path=category"
+   "u": "https://jmjuegos.mitiendanube.com/productos/the-amazing-spiderman-ps3-con-manual-q2q7r/"
   },
   {
    "s": "jm",
@@ -5484,7 +5609,7 @@
    "pr": 21000.0,
    "tr": null,
    "st": 1,
-   "u": "https://jmjuegos.mitiendanube.com/productos/killzone-3-ps3-con-manual-1y951/?entry_path=category"
+   "u": "https://jmjuegos.mitiendanube.com/productos/killzone-3-ps3-con-manual-1y951/"
   },
   {
    "s": "jm",
@@ -5494,7 +5619,7 @@
    "pr": 20000.0,
    "tr": null,
    "st": 1,
-   "u": "https://jmjuegos.mitiendanube.com/productos/call-of-duty-advanced-warfare-ps3-con-manual-g4szy/?entry_path=category"
+   "u": "https://jmjuegos.mitiendanube.com/productos/call-of-duty-advanced-warfare-ps3-con-manual-g4szy/"
   },
   {
    "s": "jm",
@@ -5504,7 +5629,7 @@
    "pr": 18000.0,
    "tr": null,
    "st": 1,
-   "u": "https://jmjuegos.mitiendanube.com/productos/pes-2012-ps3-con-manual-ii42w/?entry_path=category"
+   "u": "https://jmjuegos.mitiendanube.com/productos/pes-2012-ps3-con-manual-ii42w/"
   },
   {
    "s": "jm",
@@ -5514,7 +5639,7 @@
    "pr": 25000.0,
    "tr": null,
    "st": 1,
-   "u": "https://jmjuegos.mitiendanube.com/productos/diablo-3-ps3-con-manual-abkcg/?entry_path=category"
+   "u": "https://jmjuegos.mitiendanube.com/productos/diablo-3-ps3-con-manual-abkcg/"
   },
   {
    "s": "jm",
@@ -5524,7 +5649,7 @@
    "pr": 20000.0,
    "tr": null,
    "st": 1,
-   "u": "https://jmjuegos.mitiendanube.com/productos/borderlands-2-ps3-con-manual-ygtwn/?entry_path=category"
+   "u": "https://jmjuegos.mitiendanube.com/productos/borderlands-2-ps3-con-manual-ygtwn/"
   },
   {
    "s": "jm",
@@ -5534,7 +5659,7 @@
    "pr": 25000.0,
    "tr": null,
    "st": 1,
-   "u": "https://jmjuegos.mitiendanube.com/productos/crysis-2-ps3-con-manual-2h1hi/?entry_path=category"
+   "u": "https://jmjuegos.mitiendanube.com/productos/crysis-2-ps3-con-manual-2h1hi/"
   },
   {
    "s": "jm",
@@ -5544,7 +5669,7 @@
    "pr": 25000.0,
    "tr": null,
    "st": 1,
-   "u": "https://jmjuegos.mitiendanube.com/productos/pes-2011-ps3-con-manual-uzdah/?entry_path=category"
+   "u": "https://jmjuegos.mitiendanube.com/productos/pes-2011-ps3-con-manual-uzdah/"
   },
   {
    "s": "jm",
@@ -5554,7 +5679,7 @@
    "pr": 40000.0,
    "tr": null,
    "st": 1,
-   "u": "https://jmjuegos.mitiendanube.com/productos/injustice-2-leyendary-edition-ps4-m56oy/?entry_path=category"
+   "u": "https://jmjuegos.mitiendanube.com/productos/injustice-2-leyendary-edition-ps4-m56oy/"
   },
   {
    "s": "jm",
@@ -5564,7 +5689,7 @@
    "pr": 18000.0,
    "tr": null,
    "st": 1,
-   "u": "https://jmjuegos.mitiendanube.com/productos/gran-turismo-5-ps3-con-manual-ftsj6/?entry_path=category"
+   "u": "https://jmjuegos.mitiendanube.com/productos/gran-turismo-5-ps3-con-manual-ftsj6/"
   },
   {
    "s": "jm",
@@ -5574,7 +5699,7 @@
    "pr": 18000.0,
    "tr": null,
    "st": 1,
-   "u": "https://jmjuegos.mitiendanube.com/productos/fifa-11-ps3-con-manual-qg1az/?entry_path=category"
+   "u": "https://jmjuegos.mitiendanube.com/productos/fifa-11-ps3-con-manual-qg1az/"
   },
   {
    "s": "jm",
@@ -5584,7 +5709,7 @@
    "pr": 15000.0,
    "tr": null,
    "st": 1,
-   "u": "https://jmjuegos.mitiendanube.com/productos/fifa-10-ps3-con-manual-bg7d2/?entry_path=category"
+   "u": "https://jmjuegos.mitiendanube.com/productos/fifa-10-ps3-con-manual-bg7d2/"
   },
   {
    "s": "jm",
@@ -5594,7 +5719,7 @@
    "pr": 18000.0,
    "tr": null,
    "st": 1,
-   "u": "https://jmjuegos.mitiendanube.com/productos/gran-turismo-5-prologue-ps3-con-manual-o92b6/?entry_path=category"
+   "u": "https://jmjuegos.mitiendanube.com/productos/gran-turismo-5-prologue-ps3-con-manual-o92b6/"
   },
   {
    "s": "jm",
@@ -5604,7 +5729,7 @@
    "pr": 22000.0,
    "tr": null,
    "st": 1,
-   "u": "https://jmjuegos.mitiendanube.com/productos/f1-2010-ps3-con-manual-m1mng/?entry_path=category"
+   "u": "https://jmjuegos.mitiendanube.com/productos/f1-2010-ps3-con-manual-m1mng/"
   },
   {
    "s": "jm",
@@ -5614,7 +5739,7 @@
    "pr": 20000.0,
    "tr": null,
    "st": 1,
-   "u": "https://jmjuegos.mitiendanube.com/productos/dragon-age-origins-ps3-con-manual-1qugo/?entry_path=category"
+   "u": "https://jmjuegos.mitiendanube.com/productos/dragon-age-origins-ps3-con-manual-1qugo/"
   },
   {
    "s": "jm",
@@ -21006,26 +21131,6 @@
   },
   {
    "s": "express",
-   "n": "Gabinete Cooler Master Elite 461 Mini Tower 3 Fans Tempered Glass Black s/Fuente",
-   "p": "—",
-   "c": "Juegos",
-   "pr": 104780.0,
-   "tr": null,
-   "st": 1,
-   "u": "https://www.expressgame.com.ar/productos/gabinete-cooler-master-elite-461-mini-tower-3-fans-tempered-glass-black-s-fuente/?entry_path=category"
-  },
-  {
-   "s": "express",
-   "n": "PSN Card USA 100 USD",
-   "p": "—",
-   "c": "Juegos",
-   "pr": 325000.0,
-   "tr": null,
-   "st": 1,
-   "u": "https://www.expressgame.com.ar/productos/psn-card-usa-100-usd/?entry_path=category"
-  },
-  {
-   "s": "express",
    "n": "Playstation 5 Slim con Lectora",
    "p": "PS5",
    "c": "Consolas",
@@ -21306,16 +21411,6 @@
   },
   {
    "s": "express",
-   "n": "PlayStation Move Heroes PS3 Usado",
-   "p": "PS3",
-   "c": "Juegos",
-   "pr": 15600.0,
-   "tr": null,
-   "st": 1,
-   "u": "https://www.expressgame.com.ar/productos/playstation-move-heroes-ps3-usado-1hdht/?entry_path=category"
-  },
-  {
-   "s": "express",
    "n": "Rock Revolution PS3 Usado",
    "p": "PS3",
    "c": "Juegos",
@@ -21413,6 +21508,16 @@
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/parlante-jbl-flip-7-azul-10gup/?entry_path=category"
+  },
+  {
+   "s": "express",
+   "n": "Monitor Teros TE-3412G Gaming 34\" Curvo VA UWQHD (3440x1440) 180Hz 1ms c/ adap ARG",
+   "p": "—",
+   "c": "Juegos",
+   "pr": 976170.0,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.expressgame.com.ar/productos/monitor-teros-te-3412g-gaming-34-curvo-va-uwqhd-3440x1440-180hz-1ms-c-adap-arg-1iled/?entry_path=category"
   },
   {
    "s": "express",
@@ -21656,16 +21761,6 @@
   },
   {
    "s": "express",
-   "n": "Disco Interno HDD WESTERN DIGITAL Ultrastar DC HA340 12TB 3.5\" SATA 3.0 7200rpm",
-   "p": "—",
-   "c": "Juegos",
-   "pr": 1908335.0,
-   "tr": null,
-   "st": 1,
-   "u": "https://www.expressgame.com.ar/productos/disco-interno-hdd-western-digital-ultrastar-dc-ha340-12tb-3-5-sata-3-0-7200rpm-1ys2t/?entry_path=category"
-  },
-  {
-   "s": "express",
    "n": "Fuente MSI MAG A750GN PCIE5 750W 80 PLUS Gold",
    "p": "—",
    "c": "Juegos",
@@ -21809,7 +21904,7 @@
    "n": "Disco SSD Biwin NV3500 512GB  PCIe Gen3 M.2 2280",
    "p": "—",
    "c": "Juegos",
-   "pr": 296105.8,
+   "pr": 295197.5,
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/disco-ssd-biwin-nv3500-512gb-pcie-gen3-m-2-2280-1fj46/?entry_path=category"
@@ -22079,7 +22174,7 @@
    "n": "Placa de Video GIGABYTE NVIDIA GeForce RTX 5060 Ti GAMING OC 8G",
    "p": "—",
    "c": "Juegos",
-   "pr": 1863041.1,
+   "pr": 1857326.25,
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/placa-de-video-gigabyte-nvidia-geforce-rtx-5060-ti-gaming-oc-8g-wl6c3/?entry_path=category"
@@ -22103,16 +22198,6 @@
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/teclado-asus-m701-rog-azoth-nxsw-es-wht-prtn6/?entry_path=category"
-  },
-  {
-   "s": "express",
-   "n": "Teclado Bluettoth Logitech K250 Rosa",
-   "p": "—",
-   "c": "Juegos",
-   "pr": 43241.25,
-   "tr": null,
-   "st": 1,
-   "u": "https://www.expressgame.com.ar/productos/teclado-bluettoth-logitech-k250-rosa-1icwf/?entry_path=category"
   },
   {
    "s": "express",
@@ -22193,16 +22278,6 @@
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/notebook-hp-250r-g10-c7-150u-156-16-512-freedos-ulqps/?entry_path=category"
-  },
-  {
-   "s": "express",
-   "n": "Notebook Lenovo IdeaPad 16\", R5 5625, 8gb, 512sd , Win",
-   "p": "—",
-   "c": "Juegos",
-   "pr": 2320532.5,
-   "tr": null,
-   "st": 1,
-   "u": "https://www.expressgame.com.ar/productos/notebook-lenovo-ideapad-16-r5-5625-8gb-512sd-win-1ndlq/?entry_path=category"
   },
   {
    "s": "express",
@@ -22439,7 +22514,7 @@
    "n": "Auricular LOGITECH H390 Rosa",
    "p": "—",
    "c": "Accesorios",
-   "pr": 87168.0,
+   "pr": 88530.0,
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/auricular-logitech-h390-rosa-17qm9/?entry_path=category"
@@ -23759,7 +23834,7 @@
    "n": "Mouse c/cable GENIUS Micro Traveler V2 Plata",
    "p": "—",
    "c": "Accesorios",
-   "pr": 13993.2,
+   "pr": 14641.25,
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/mouse-c-cable-genius-micro-traveler-v2-plata/?entry_path=category"
@@ -23833,6 +23908,16 @@
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/mouse-nx-7010-inalambrico-gray-new-pack/?entry_path=category"
+  },
+  {
+   "s": "express",
+   "n": "Mouse c/cable GENIUS Micro Traveler V2 Ruby",
+   "p": "—",
+   "c": "Accesorios",
+   "pr": 14641.25,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.expressgame.com.ar/productos/mouse-c-cable-genius-micro-traveler-v2-ruby/?entry_path=category"
   },
   {
    "s": "express",
@@ -23969,20 +24054,10 @@
    "n": "Auricular GENIUS HS-04S Azul",
    "p": "—",
    "c": "Accesorios",
-   "pr": 30301.7,
+   "pr": 30208.75,
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/auricular-genius-hs-04s-azul/?entry_path=category"
-  },
-  {
-   "s": "express",
-   "n": "Disco Interno SSD LEXAR NF100 250GB 2.5” SATA III",
-   "p": "—",
-   "c": "Juegos",
-   "pr": 111117.5,
-   "tr": null,
-   "st": 1,
-   "u": "https://www.expressgame.com.ar/productos/disco-interno-ssd-lexar-nf100-250gb-2-5-sata-iii/?entry_path=category"
   },
   {
    "s": "express",
@@ -24096,16 +24171,6 @@
   },
   {
    "s": "express",
-   "n": "Motherboard GIGABYTE B850 EAGLE WIFI6E AM5 DDR5",
-   "p": "—",
-   "c": "Juegos",
-   "pr": 514637.5,
-   "tr": null,
-   "st": 1,
-   "u": "https://www.expressgame.com.ar/productos/motherboard-gigabyte-b850-eagle-wifi6e-am5-ddr5/?entry_path=category"
-  },
-  {
-   "s": "express",
    "n": "Webcam Klip Xtreme conferencia PTZ 4K IA",
    "p": "—",
    "c": "Juegos",
@@ -24123,16 +24188,6 @@
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/water-cooler-cooler-master-masterliquid-core-nex-360-3-fans-120mm-argb-white/?entry_path=category"
-  },
-  {
-   "s": "express",
-   "n": "Water Cooler MSI MAG CORELIQUID A13 240 BLACK",
-   "p": "—",
-   "c": "Juegos",
-   "pr": 151726.25,
-   "tr": null,
-   "st": 1,
-   "u": "https://www.expressgame.com.ar/productos/water-cooler-msi-mag-coreliquid-a13-240-black/?entry_path=category"
   },
   {
    "s": "express",
@@ -24466,6 +24521,16 @@
   },
   {
    "s": "express",
+   "n": "Teclado Redragon Kumara K552 RGB Negro",
+   "p": "—",
+   "c": "Juegos",
+   "pr": 98133.75,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.expressgame.com.ar/productos/teclado-redragon-kumara-k552-rgb-negro/?entry_path=category"
+  },
+  {
+   "s": "express",
    "n": "Teclado gamer mecánico Corsair K70 CORE RGB USB Gris EN",
    "p": "—",
    "c": "Juegos",
@@ -24506,13 +24571,13 @@
   },
   {
    "s": "express",
-   "n": "Teclado gamer Corsair K70 CORE TKL RGB USB",
+   "n": "Teclado Redragon Kumara 2 K552 Rainbow Negro",
    "p": "—",
    "c": "Juegos",
-   "pr": 249421.25,
+   "pr": 86238.75,
    "tr": null,
    "st": 1,
-   "u": "https://www.expressgame.com.ar/productos/teclado-gamer-corsair-k70-core-tkl-rgb-usb/?entry_path=category"
+   "u": "https://www.expressgame.com.ar/productos/teclado-redragon-kumara-2-k552-rainbow-negro/?entry_path=category"
   },
   {
    "s": "express",
@@ -24566,6 +24631,16 @@
   },
   {
    "s": "express",
+   "n": "Teclado Redragon Kumara K552 RBN Magnético Negro",
+   "p": "—",
+   "c": "Juegos",
+   "pr": 120201.25,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.expressgame.com.ar/productos/teclado-redragon-kumara-k552-rbn-magnetico-negro/?entry_path=category"
+  },
+  {
+   "s": "express",
    "n": "UPS Forza Online FDC-1022R-I 1K 1000VA/900W rack",
    "p": "—",
    "c": "Juegos",
@@ -24579,7 +24654,7 @@
    "n": "UPS FDC Forza Online 3000VA 3000W",
    "p": "—",
    "c": "Juegos",
-   "pr": 1556440.1,
+   "pr": 1566077.5,
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/ups-fdc-forza-online-3000va-3000w/?entry_path=category"
@@ -24616,6 +24691,26 @@
   },
   {
    "s": "express",
+   "n": "Teclado Redragon Kumara K552 RGB Blanco",
+   "p": "—",
+   "c": "Juegos",
+   "pr": 98133.75,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.expressgame.com.ar/productos/teclado-redragon-kumara-k552-rgb-blanco/?entry_path=category"
+  },
+  {
+   "s": "express",
+   "n": "Teclado c/Cable Logitech G213 Negro Switch Híbrido Español",
+   "p": "Switch",
+   "c": "Accesorios",
+   "pr": 113993.75,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.expressgame.com.ar/productos/teclado-c-cable-logitech-g213-negro-switch-hibrido-espanol/?entry_path=category"
+  },
+  {
+   "s": "express",
    "n": "Teclado Redragon Eisa Pro K686 Negro",
    "p": "—",
    "c": "Juegos",
@@ -24633,6 +24728,16 @@
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/teclado-logitech-pro-x60-blanco/?entry_path=category"
+  },
+  {
+   "s": "express",
+   "n": "Teclado Redragon Dragonborn K630 Negro",
+   "p": "—",
+   "c": "Juegos",
+   "pr": 70330.0,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.expressgame.com.ar/productos/teclado-redragon-dragonborn-k630-negro/?entry_path=category"
   },
   {
    "s": "express",
@@ -24663,6 +24768,16 @@
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/teclado-redragon-eisa-k686-magnetico/?entry_path=category"
+  },
+  {
+   "s": "express",
+   "n": "Teclado Redragon Fizz K617 Magnético Negro",
+   "p": "—",
+   "c": "Juegos",
+   "pr": 98133.75,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.expressgame.com.ar/productos/teclado-redragon-fizz-k617-magnetico-negro/?entry_path=category"
   },
   {
    "s": "express",
@@ -24756,6 +24871,16 @@
   },
   {
    "s": "express",
+   "n": "Teclado Inalámbrico Redragon Horus K621 TKL Negro",
+   "p": "—",
+   "c": "Juegos",
+   "pr": 170657.5,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.expressgame.com.ar/productos/teclado-inalambrico-redragon-horus-k621-tkl-negro/?entry_path=category"
+  },
+  {
+   "s": "express",
    "n": "Teclado Inalámbrico LOGITECH MX Keys Mini Blanco",
    "p": "—",
    "c": "Juegos",
@@ -24803,6 +24928,16 @@
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/teclado-inalambrico-redragon-ucal-pro-k673/?entry_path=category"
+  },
+  {
+   "s": "express",
+   "n": "Teclado Inalámbrico Redragon Volcano Pro K526",
+   "p": "—",
+   "c": "Juegos",
+   "pr": 66933.75,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.expressgame.com.ar/productos/teclado-inalambrico-redragon-volcano-pro-k526/?entry_path=category"
   },
   {
    "s": "express",
@@ -24859,10 +24994,20 @@
    "n": "Tarjeta de Memoria KINGSTON High Endurance MicroSDXC 64GB UHS-I U1 V10 A1 95MB/s",
    "p": "—",
    "c": "Juegos",
-   "pr": 153042.5,
+   "pr": 149646.25,
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/tarjeta-de-memoria-kingston-high-endurance-microsdxc-64gb-uhs-i-u1-v10-a1-95mb-s/?entry_path=category"
+  },
+  {
+   "s": "express",
+   "n": "Tarjeta microSDXC Lexar 633x 32GB UHS-I C10 sin adaptador",
+   "p": "—",
+   "c": "Juegos",
+   "pr": 33296.25,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.expressgame.com.ar/productos/tarjeta-microsdxc-lexar-633x-32gb-uhs-i-c10-sin-adaptador-1inop/?entry_path=category"
   },
   {
    "s": "express",
@@ -24929,7 +25074,7 @@
    "n": "Tarjeta de Memoria KINGSTON Canvas Go Plus 64GB G4",
    "p": "—",
    "c": "Juegos",
-   "pr": 111531.9,
+   "pr": 112222.5,
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/tarjeta-de-memoria-kingston-canvas-go-plus-64gb-g4/?entry_path=category"
@@ -25013,16 +25158,6 @@
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/tarjeta-sdxc-lexar-1800x-128gb-uhs-ii-c10-zxfoe/?entry_path=category"
-  },
-  {
-   "s": "express",
-   "n": "Tarjeta SILVER PLUS SDXC Lexar 128GB UHS-I",
-   "p": "—",
-   "c": "Juegos",
-   "pr": 198380.0,
-   "tr": null,
-   "st": 1,
-   "u": "https://www.expressgame.com.ar/productos/tarjeta-silver-plus-sdxc-lexar-128gb-uhs-i/?entry_path=category"
   },
   {
    "s": "express",
@@ -25139,7 +25274,7 @@
    "n": "Router Mesh Cudy AC3000 Gigabit 2 pack",
    "p": "—",
    "c": "Juegos",
-   "pr": 346448.0,
+   "pr": 351861.25,
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/router-mesh-cudy-ac3000-gigabit-2-pack/?entry_path=category"
@@ -25189,7 +25324,7 @@
    "n": "Router Cudy AC1200 4G LTE Cat4",
    "p": "—",
    "c": "Juegos",
-   "pr": 158745.7,
+   "pr": 158258.75,
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/router-cudy-ac1200-4g-lte-cat4/?entry_path=category"
@@ -25223,16 +25358,6 @@
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/procesador-intel-core-i9-12900k-2-40ghz-lga1700-ddr4-ddr5/?entry_path=category"
-  },
-  {
-   "s": "express",
-   "n": "Protector Tensión FSP Forza 2200W 6 Tomas",
-   "p": "—",
-   "c": "Juegos",
-   "pr": 55786.25,
-   "tr": null,
-   "st": 1,
-   "u": "https://www.expressgame.com.ar/productos/protector-tension-fsp-forza-2200w-6-tomas/?entry_path=category"
   },
   {
    "s": "express",
@@ -25389,7 +25514,7 @@
    "n": "Procesador AMD Ryzen 5 8500G 3.50GHz AM5 DDR5",
    "p": "—",
    "c": "Juegos",
-   "pr": 454069.1,
+   "pr": 452676.25,
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/procesador-amd-ryzen-5-8500g-3-50ghz-am5-ddr5/?entry_path=category"
@@ -25659,7 +25784,7 @@
    "n": "Power Klip Xtreme 50000 mAh Laptos celus Tabl",
    "p": "—",
    "c": "Juegos",
-   "pr": 326698.35,
+   "pr": 328721.25,
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/power-klip-xtreme-50000-mah-laptos-celus-tabl/?entry_path=category"
@@ -25779,7 +25904,7 @@
    "n": "Placa de Video GIGABYTE AMD Radeon RX 7600 GAMING OC 8G",
    "p": "—",
    "c": "Juegos",
-   "pr": 1484588.75,
+   "pr": 1493781.25,
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/placa-de-video-gigabyte-amd-radeon-rx-7600-gaming-oc-8g/?entry_path=category"
@@ -25813,26 +25938,6 @@
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/placa-de-video-asus-nvidia-geforce-t1-rtx5060ti-08/?entry_path=category"
-  },
-  {
-   "s": "express",
-   "n": "Pen Drive SANDISK Cruzer Blade 128GB USB 2.0 Tipo A Negro",
-   "p": "—",
-   "c": "Juegos",
-   "pr": 56013.75,
-   "tr": null,
-   "st": 1,
-   "u": "https://www.expressgame.com.ar/productos/pen-drive-sandisk-cruzer-blade-128gb-usb-2-0-tipo-a-negro/?entry_path=category"
-  },
-  {
-   "s": "express",
-   "n": "Pen Drive SANDISK Ultra Shift 32GB USB-A 3.2 Gen 1 Bachelor Button",
-   "p": "—",
-   "c": "Juegos",
-   "pr": 38756.25,
-   "tr": null,
-   "st": 1,
-   "u": "https://www.expressgame.com.ar/productos/pen-drive-sandisk-ultra-shift-32gb-usb-a-3-2-gen-1-bachelor-button/?entry_path=category"
   },
   {
    "s": "express",
@@ -25876,16 +25981,6 @@
   },
   {
    "s": "express",
-   "n": "Pen Drive SANDISK Ultra Shift 32GB USB-A 3.2 Gen 1 Black",
-   "p": "—",
-   "c": "Juegos",
-   "pr": 38756.25,
-   "tr": null,
-   "st": 1,
-   "u": "https://www.expressgame.com.ar/productos/pen-drive-sandisk-ultra-shift-32gb-usb-a-3-2-gen-1-black/?entry_path=category"
-  },
-  {
-   "s": "express",
    "n": "Pen Drive Lexar JumpDrive V40 64GB USB 2.0 Negro",
    "p": "—",
    "c": "Juegos",
@@ -25903,16 +25998,6 @@
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/pen-drive-lexar-m22-64gb-usb-2-0/?entry_path=category"
-  },
-  {
-   "s": "express",
-   "n": "Pen Drive KINGSTON DataTraveler 70 64GB USB 3.2 Gen 1 Tipo C Negro",
-   "p": "—",
-   "c": "Juegos",
-   "pr": 35603.75,
-   "tr": null,
-   "st": 1,
-   "u": "https://www.expressgame.com.ar/productos/pen-drive-kingston-datatraveler-70-64gb-usb-3-2-gen-1-tipo-c-negro/?entry_path=category"
   },
   {
    "s": "express",
@@ -25943,6 +26028,16 @@
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/pen-drive-adata-uv240-64gb-usb-2-0-white/?entry_path=category"
+  },
+  {
+   "s": "express",
+   "n": "Palanca Logitech Driving Force Shifter para G29 y G920",
+   "p": "—",
+   "c": "Juegos",
+   "pr": 153270.0,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.expressgame.com.ar/productos/palanca-logitech-driving-force-shifter-para-g29-y-g920/?entry_path=category"
   },
   {
    "s": "express",
@@ -26186,6 +26281,16 @@
   },
   {
    "s": "express",
+   "n": "Notebook Lenovo ThinkBook 16, CORE 5_210H, 8GB, 512SSD, FREEDOS",
+   "p": "—",
+   "c": "Juegos",
+   "pr": 2373702.5,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.expressgame.com.ar/productos/notebook-lenovo-thinkbook-16-core-5_210h-8gb-512ssd-freedos/?entry_path=category"
+  },
+  {
+   "s": "express",
    "n": "Notebook MSI Modern 14 H D2RMG Intel Core 7 240H 14\" 16GB DDR4 (2 x8GB) 512GB NVMe W11 Home",
    "p": "—",
    "c": "Juegos",
@@ -26296,13 +26401,13 @@
   },
   {
    "s": "express",
-   "n": "Notebook IdeaPad Slim 3 15.6\" R5, 8gb 512 ssd, win 11 home",
+   "n": "Mouse c/Cable Logitech M100 Negro",
    "p": "—",
-   "c": "Consolas",
-   "pr": 2254200.0,
+   "c": "Accesorios",
+   "pr": 14738.75,
    "tr": null,
    "st": 1,
-   "u": "https://www.expressgame.com.ar/productos/notebook-ideapad-slim-3-15-6-r5-8gb-512-ssd-win-11-home-1u5ay/?entry_path=category"
+   "u": "https://www.expressgame.com.ar/productos/mouse-c-cable-logitech-m100-negro/?entry_path=category"
   },
   {
    "s": "express",
@@ -26386,16 +26491,6 @@
   },
   {
    "s": "express",
-   "n": "Notebook Lenovo V15 G4 R7 16G 512G Freedos",
-   "p": "—",
-   "c": "Juegos",
-   "pr": 3077213.75,
-   "tr": null,
-   "st": 1,
-   "u": "https://www.expressgame.com.ar/productos/notebook-lenovo-v15-g4-r7-16g-512g-freedos-y9r3i/?entry_path=category"
-  },
-  {
-   "s": "express",
    "n": "Mouse gamer CORSAIR MMO SCIMITAR ELITE Wireless SE, gris metálico",
    "p": "—",
    "c": "Juegos",
@@ -26413,16 +26508,6 @@
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/mouse-c-cable-logitech-g203-negro/?entry_path=category"
-  },
-  {
-   "s": "express",
-   "n": "Mouse gamer CORSAIR MMO SCIMITAR ELITE Wireless SE, blanco",
-   "p": "—",
-   "c": "Juegos",
-   "pr": 391134.8,
-   "tr": null,
-   "st": 1,
-   "u": "https://www.expressgame.com.ar/productos/mouse-gamer-corsair-mmo-scimitar-elite-wireless-se-blanco/?entry_path=category"
   },
   {
    "s": "express",
@@ -26499,10 +26584,30 @@
    "n": "Mouse c/Cable Logitech G203 Azul",
    "p": "—",
    "c": "Accesorios",
-   "pr": 51263.5,
+   "pr": 51106.25,
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/mouse-c-cable-logitech-g203-azul/?entry_path=category"
+  },
+  {
+   "s": "express",
+   "n": "Mouse c/Cable Logitech G203 Blanco",
+   "p": "—",
+   "c": "Accesorios",
+   "pr": 51106.25,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.expressgame.com.ar/productos/mouse-c-cable-logitech-g203-blanco/?entry_path=category"
+  },
+  {
+   "s": "express",
+   "n": "Mouse Redragon M711 Cobra Negro",
+   "p": "—",
+   "c": "Juegos",
+   "pr": 41665.0,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.expressgame.com.ar/productos/mouse-redragon-m711-cobra-negro/?entry_path=category"
   },
   {
    "s": "express",
@@ -26546,6 +26651,16 @@
   },
   {
    "s": "express",
+   "n": "Mouse Pad Redragon Kunlun L",
+   "p": "—",
+   "c": "Juegos",
+   "pr": 45516.25,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.expressgame.com.ar/productos/mouse-pad-redragon-kunlun-l/?entry_path=category"
+  },
+  {
+   "s": "express",
    "n": "Mouse Klip Xtreme ThumbGlide Recargable",
    "p": "—",
    "c": "Juegos",
@@ -26566,6 +26681,26 @@
   },
   {
    "s": "express",
+   "n": "Mouse Pad Logitecg G240",
+   "p": "—",
+   "c": "Juegos",
+   "pr": 35538.75,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.expressgame.com.ar/productos/mouse-pad-logitecg-g240/?entry_path=category"
+  },
+  {
+   "s": "express",
+   "n": "Mouse Inalámbrico Redragon K1ng Ultra M999",
+   "p": "—",
+   "c": "Juegos",
+   "pr": 86108.75,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.expressgame.com.ar/productos/mouse-inalambrico-redragon-k1ng-ultra-m999/?entry_path=category"
+  },
+  {
+   "s": "express",
    "n": "Mouse Inalámbrico Signature Confort Plus M850 L",
    "p": "—",
    "c": "Juegos",
@@ -26579,7 +26714,7 @@
    "n": "Mouse Inalámbrico Logitech PRO X2 Superstrike",
    "p": "—",
    "c": "Juegos",
-   "pr": 423377.5,
+   "pr": 431551.25,
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/mouse-inalambrico-logitech-pro-x2-superstrike/?entry_path=category"
@@ -26596,6 +26731,26 @@
   },
   {
    "s": "express",
+   "n": "Mouse Redragon Centrophorus RGB M601",
+   "p": "—",
+   "c": "Juegos",
+   "pr": 37001.25,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.expressgame.com.ar/productos/mouse-redragon-centrophorus-rgb-m601/?entry_path=category"
+  },
+  {
+   "s": "express",
+   "n": "Mouse Inalámbrico Redragon St4r Pro M917 Azul",
+   "p": "—",
+   "c": "Juegos",
+   "pr": 83200.0,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.expressgame.com.ar/productos/mouse-inalambrico-redragon-st4r-pro-m917-azul/?entry_path=category"
+  },
+  {
+   "s": "express",
    "n": "Mouse Inalámbrico Logitech Pebble 2 M350 Blanco",
    "p": "—",
    "c": "Juegos",
@@ -26603,6 +26758,16 @@
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/mouse-inalambrico-logitech-pebble-2-m350-blanco/?entry_path=category"
+  },
+  {
+   "s": "express",
+   "n": "Mouse Pad Logitech XL Gris",
+   "p": "—",
+   "c": "Juegos",
+   "pr": 65780.0,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.expressgame.com.ar/productos/mouse-pad-logitech-xl-gris/?entry_path=category"
   },
   {
    "s": "express",
@@ -26616,6 +26781,26 @@
   },
   {
    "s": "express",
+   "n": "Mouse Redragon Griffin M607 RGB Negro",
+   "p": "—",
+   "c": "Juegos",
+   "pr": 38626.25,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.expressgame.com.ar/productos/mouse-redragon-griffin-m607-rgb-negro/?entry_path=category"
+  },
+  {
+   "s": "express",
+   "n": "Mouse Pad Redragon Flick XL PO32",
+   "p": "—",
+   "c": "Juegos",
+   "pr": 47206.25,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.expressgame.com.ar/productos/mouse-pad-redragon-flick-xl-po32/?entry_path=category"
+  },
+  {
+   "s": "express",
    "n": "Mouse Inalámbrico Logitech M280 Azul",
    "p": "—",
    "c": "Juegos",
@@ -26623,16 +26808,6 @@
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/mouse-inalambrico-logitech-m280-azul/?entry_path=category"
-  },
-  {
-   "s": "express",
-   "n": "Mouse Inalámbrico Logitech Pebble 2 M350 Rosa",
-   "p": "—",
-   "c": "Juegos",
-   "pr": 56013.75,
-   "tr": null,
-   "st": 1,
-   "u": "https://www.expressgame.com.ar/productos/mouse-inalambrico-logitech-pebble-2-m350-rosa/?entry_path=category"
   },
   {
    "s": "express",
@@ -26659,10 +26834,20 @@
    "n": "Mouse Inalámbrico Logitech PRO X Superlight 2SE",
    "p": "—",
    "c": "Juegos",
-   "pr": 279093.75,
+   "pr": 279061.25,
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/mouse-inalambrico-logitech-pro-x-superlight-2se/?entry_path=category"
+  },
+  {
+   "s": "express",
+   "n": "Mouse Inalámbrico Redragon K1NG Pro M916 4K Negro",
+   "p": "—",
+   "c": "Juegos",
+   "pr": 129057.5,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.expressgame.com.ar/productos/mouse-inalambrico-redragon-k1ng-pro-m916-4k-negro/?entry_path=category"
   },
   {
    "s": "express",
@@ -26686,6 +26871,16 @@
   },
   {
    "s": "express",
+   "n": "Mouse Inalámbrico Logitech G703 Lightspeed Negro",
+   "p": "—",
+   "c": "Juegos",
+   "pr": 172152.5,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.expressgame.com.ar/productos/mouse-inalambrico-logitech-g703-lightspeed-negro/?entry_path=category"
+  },
+  {
+   "s": "express",
    "n": "Mouse Inalámbrico Logitech G305 Blanco",
    "p": "—",
    "c": "Juegos",
@@ -26693,6 +26888,16 @@
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/mouse-inalambrico-logitech-g305-blanco/?entry_path=category"
+  },
+  {
+   "s": "express",
+   "n": "Mouse Inalámbrico Logitech M170 Rojo",
+   "p": "—",
+   "c": "Juegos",
+   "pr": 20036.25,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.expressgame.com.ar/productos/mouse-inalambrico-logitech-m170-rojo/?entry_path=category"
   },
   {
    "s": "express",
@@ -26749,7 +26954,7 @@
    "n": "Mouse Inalámbrico Logitech G903 Lightspeed Negro",
    "p": "—",
    "c": "Juegos",
-   "pr": 244222.9,
+   "pr": 243473.75,
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/mouse-inalambrico-logitech-g903-lightspeed-negro/?entry_path=category"
@@ -26779,7 +26984,7 @@
    "n": "Mouse Inalámbrico Bluetooth Logitech MX Master 3S",
    "p": "—",
    "c": "Juegos",
-   "pr": 216720.0,
+   "pr": 220106.25,
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/mouse-inalambrico-bluetooth-logitech-mx-master-3s/?entry_path=category"
@@ -26799,7 +27004,7 @@
    "n": "Mouse Inalámbrico LOGITECH G502 Lightspeed Negro",
    "p": "—",
    "c": "Juegos",
-   "pr": 225632.0,
+   "pr": 229157.5,
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/mouse-inalambrico-logitech-g502-lightspeed-negro/?entry_path=category"
@@ -27069,7 +27274,7 @@
    "n": "Motherboard MSI B850M GAMING PRO WIFI6E AM5 DDR5",
    "p": "—",
    "c": "Juegos",
-   "pr": 457513.35,
+   "pr": 460346.25,
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/motherboard-msi-b850m-gaming-pro-wifi6e-am5-ddr5/?entry_path=category"
@@ -27269,7 +27474,7 @@
    "n": "Motherboard ASUS PRIME H610M-K LGA 1700 DDR5",
    "p": "—",
    "c": "Juegos",
-   "pr": 190634.6,
+   "pr": 191815.0,
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/motherboard-asus-prime-h610m-k-lga-1700-ddr5/?entry_path=category"
@@ -27299,7 +27504,7 @@
    "n": "Motherboard ASUS ROG STRIX Z890-A GAMING WIFI LGA1851 DDR5",
    "p": "—",
    "c": "Juegos",
-   "pr": 1190698.7,
+   "pr": 1187046.25,
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/motherboard-asus-rog-strix-z890-a-gaming-wifi-lga1851-ddr5/?entry_path=category"
@@ -27449,27 +27654,17 @@
    "n": "Motherboard ASUS PRIME B650M-A II AM5 DDR5",
    "p": "—",
    "c": "Juegos",
-   "pr": 336317.9,
+   "pr": 335286.25,
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/motherboard-asus-prime-b650m-a-ii-am5-ddr5/?entry_path=category"
   },
   {
    "s": "express",
-   "n": "Motherboard ASUS PRIME A620M-K AM5 DDR5",
-   "p": "—",
-   "c": "Juegos",
-   "pr": 213947.5,
-   "tr": null,
-   "st": 1,
-   "u": "https://www.expressgame.com.ar/productos/motherboard-asus-prime-a620m-k-am5-ddr5/?entry_path=category"
-  },
-  {
-   "s": "express",
    "n": "Motherboard ASUS B650M-AYW WIFI AM5 DDR5",
    "p": "—",
    "c": "Juegos",
-   "pr": 343456.0,
+   "pr": 348822.5,
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/motherboard-asus-b650m-ayw-wifi-am5-ddr5/?entry_path=category"
@@ -27479,7 +27674,7 @@
    "n": "Motherboard ASUS PRIME B840M-A AM5 DDR5",
    "p": "—",
    "c": "Juegos",
-   "pr": 347956.1,
+   "pr": 346888.75,
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/motherboard-asus-prime-b840m-a-am5-ddr5/?entry_path=category"
@@ -27609,7 +27804,7 @@
    "n": "Monitor GIGABYTE 25\" Edge FHD GS25F2A - 240hz 1ms",
    "p": "—",
    "c": "Juegos",
-   "pr": 438241.8,
+   "pr": 436897.5,
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/monitor-gigabyte-25-edge-fhd-gs25f2a-240hz-1ms/?entry_path=category"
@@ -27683,6 +27878,16 @@
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/monitor-asus-tuf-gaming-vg34vql3a-j/?entry_path=category"
+  },
+  {
+   "s": "express",
+   "n": "Monitor AOC G2790VX 27\" VA FHD (1920 x 1080) 144Hz 1ms Gaming Ficha USA",
+   "p": "—",
+   "c": "Juegos",
+   "pr": 307433.75,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.expressgame.com.ar/productos/monitor-aoc-g2790vx-27-va-fhd-1920-x-1080-144hz-1ms-gaming-ficha-usa/?entry_path=category"
   },
   {
    "s": "express",
@@ -27829,7 +28034,7 @@
    "n": "Memoria SODIMM Prop. DDR5 8GB 5600Mhz CL46 1.1V",
    "p": "—",
    "c": "Juegos",
-   "pr": 546784.0,
+   "pr": 548291.25,
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/memoria-sodimm-prop-ddr5-8gb-5600mhz-cl46-1-1v/?entry_path=category"
@@ -27839,7 +28044,7 @@
    "n": "Micrófono QuadCast 2S Usb/ Rgb",
    "p": "—",
    "c": "Juegos",
-   "pr": 383216.0,
+   "pr": 389203.75,
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/microfono-quadcast-2s-usb-rgb/?entry_path=category"
@@ -27859,7 +28064,7 @@
    "n": "Memoria SODIMM Fury DDR5 32GB 5600MHz Impact Negra",
    "p": "—",
    "c": "Juegos",
-   "pr": 2027936.0,
+   "pr": 2008126.25,
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/memoria-sodimm-fury-ddr5-32gb-5600mhz-impact-negra/?entry_path=category"
@@ -27873,6 +28078,16 @@
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/microfono-asus-c501-rog-carnyx-na/?entry_path=category"
+  },
+  {
+   "s": "express",
+   "n": "Memoria Ram UDIMM KINGSTON Fury Beast 16GB DDR4 3200MHz CL16 1.35V Single Negro",
+   "p": "—",
+   "c": "Juegos",
+   "pr": 609098.75,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.expressgame.com.ar/productos/memoria-ram-udimm-kingston-fury-beast-16gb-ddr4-3200mhz-cl16-1-35v-single-negro/?entry_path=category"
   },
   {
    "s": "express",
@@ -27949,7 +28164,7 @@
    "n": "Memoria Ram SODIMM KINGSTON KVR 16GB DDR4 3200MHz CL22 1.20V Single Negro",
    "p": "—",
    "c": "Juegos",
-   "pr": 599933.75,
+   "pr": 593271.25,
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/memoria-ram-sodimm-kingston-kvr-16gb-ddr4-3200mhz-cl22-1-20v-single-negro/?entry_path=category"
@@ -28109,7 +28324,7 @@
    "n": "Memoria PC Fury DDR5 16GB 5600 Beast Negra",
    "p": "—",
    "c": "Juegos",
-   "pr": 998806.25,
+   "pr": 1024270.0,
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/memoria-pc-fury-ddr5-16gb-5600-beast-negra/?entry_path=category"
@@ -28139,7 +28354,7 @@
    "n": "Memoria PC DDR5 8GB 5600Mhz CL46 1.1V 16Gbit",
    "p": "—",
    "c": "Juegos",
-   "pr": 544680.8,
+   "pr": 543010.0,
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/memoria-pc-ddr5-8gb-5600mhz-cl46-1-1v-16gbit/?entry_path=category"
@@ -28199,7 +28414,7 @@
    "n": "Memoria LEXAR UDIMM DDR5 16GB 5600MHz",
    "p": "—",
    "c": "Juegos",
-   "pr": 860405.0,
+   "pr": 848786.25,
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/memoria-lexar-udimm-ddr5-16gb-5600mhz/?entry_path=category"
@@ -28213,16 +28428,6 @@
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/memoria-lexar-udimm-ddr4-16gb-3200mhz/?entry_path=category"
-  },
-  {
-   "s": "express",
-   "n": "Memoria LEXAR SODIMM DDR4 16GB 3200MHz",
-   "p": "—",
-   "c": "Juegos",
-   "pr": 386148.75,
-   "tr": null,
-   "st": 1,
-   "u": "https://www.expressgame.com.ar/productos/memoria-lexar-sodimm-ddr4-16gb-3200mhz/?entry_path=category"
   },
   {
    "s": "express",
@@ -28286,6 +28491,36 @@
   },
   {
    "s": "express",
+   "n": "Joystick Redragon Saturn G807",
+   "p": "Saturn",
+   "c": "Accesorios",
+   "pr": 51398.75,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.expressgame.com.ar/productos/joystick-redragon-saturn-g807/?entry_path=category"
+  },
+  {
+   "s": "express",
+   "n": "Joystick Inalàmbrico Redragon Darkflame G820",
+   "p": "—",
+   "c": "Accesorios",
+   "pr": 139587.5,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.expressgame.com.ar/productos/joystick-inalambrico-redragon-darkflame-g820/?entry_path=category"
+  },
+  {
+   "s": "express",
+   "n": "Joystick Inalámbrico Redragon Harrow G808 PRO V1",
+   "p": "—",
+   "c": "Accesorios",
+   "pr": 106372.5,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.expressgame.com.ar/productos/joystick-inalambrico-redragon-harrow-g808-pro-v1/?entry_path=category"
+  },
+  {
+   "s": "express",
    "n": "Gabinete GIGABYTE C102 GLASS ICE BLANCO Mid Tower S/Fuente",
    "p": "—",
    "c": "Juegos",
@@ -28299,7 +28534,7 @@
    "n": "Gabinete GIGABYTE C102 GLASS NEGRO Mid Tower S/Fuente",
    "p": "—",
    "c": "Juegos",
-   "pr": 118592.0,
+   "pr": 120445.0,
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/gabinete-gigabyte-c102-glass-negro-mid-tower-s-fuente/?entry_path=category"
@@ -28466,16 +28701,6 @@
   },
   {
    "s": "express",
-   "n": "Fuente Teros TE-7175N 750W 80 Plus Gold ATX Full Modular",
-   "p": "—",
-   "c": "Juegos",
-   "pr": 172055.0,
-   "tr": null,
-   "st": 1,
-   "u": "https://www.expressgame.com.ar/productos/fuente-teros-te-7175n-750w-80-plus-gold-atx-full-modular/?entry_path=category"
-  },
-  {
-   "s": "express",
    "n": "Fuente Teros TE-1320G 850W 80 Plus Platinum ATX Full Modular",
    "p": "—",
    "c": "Juegos",
@@ -28523,6 +28748,16 @@
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/fuente-msi-mag-a650gn-ii-650w-80-plus-gold-atx-cable-usa/?entry_path=category"
+  },
+  {
+   "s": "express",
+   "n": "Fuente Cooler Master Elite Gold 850W Full Modular 80 Plus",
+   "p": "—",
+   "c": "Juegos",
+   "pr": 276737.5,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.expressgame.com.ar/productos/fuente-cooler-master-elite-gold-850w-full-modular-80-plus/?entry_path=category"
   },
   {
    "s": "express",
@@ -28616,6 +28851,16 @@
   },
   {
    "s": "express",
+   "n": "Fuente Cooler Master Elite Gold 1000W Full Modular 80 Plus",
+   "p": "—",
+   "c": "Juegos",
+   "pr": 356720.0,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.expressgame.com.ar/productos/fuente-cooler-master-elite-gold-1000w-full-modular-80-plus/?entry_path=category"
+  },
+  {
+   "s": "express",
    "n": "Fan Cooler Master MF120 Lite ARGB 3-Pack",
    "p": "—",
    "c": "Juegos",
@@ -28696,6 +28941,16 @@
   },
   {
    "s": "express",
+   "n": "Estructura para Simulador Redragon Cyclone",
+   "p": "—",
+   "c": "Juegos",
+   "pr": 1808641.25,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.expressgame.com.ar/productos/estructura-para-simulador-redragon-cyclone/?entry_path=category"
+  },
+  {
+   "s": "express",
    "n": "Fuente CORSAIR CX-M Series CX750M 750W ATX 3.1 Cybenetics Bronze Semi-Modular",
    "p": "—",
    "c": "Juegos",
@@ -28716,13 +28971,13 @@
   },
   {
    "s": "express",
-   "n": "Fuente ASUS TUF GAMING 1000W GOLD EVO",
+   "n": "Estructura de Simulador Redragon Vortex",
    "p": "—",
    "c": "Juegos",
-   "pr": 386896.25,
+   "pr": 1186721.25,
    "tr": null,
    "st": 1,
-   "u": "https://www.expressgame.com.ar/productos/fuente-asus-tuf-gaming-1000w-gold-evo/?entry_path=category"
+   "u": "https://www.expressgame.com.ar/productos/estructura-de-simulador-redragon-vortex/?entry_path=category"
   },
   {
    "s": "express",
@@ -28856,16 +29111,6 @@
   },
   {
    "s": "express",
-   "n": "Disco Interno SSD ADATA XPG MARS 970 PLUS 1TB PCIe",
-   "p": "—",
-   "c": "Juegos",
-   "pr": 636252.5,
-   "tr": null,
-   "st": 1,
-   "u": "https://www.expressgame.com.ar/productos/disco-interno-ssd-adata-xpg-mars-970-plus-1tb-pcie/?entry_path=category"
-  },
-  {
-   "s": "express",
    "n": "Disco Interno SSD ADATA LEGEND 710 1T M.2 2280 PCI",
    "p": "—",
    "c": "Juegos",
@@ -28883,6 +29128,16 @@
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/disco-interno-ssd-adata-legend-710-512gb-m-2-2280-12k2f/?entry_path=category"
+  },
+  {
+   "s": "express",
+   "n": "Cámara Web Logitech C922",
+   "p": "—",
+   "c": "Juegos",
+   "pr": 222235.0,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.expressgame.com.ar/productos/camara-web-logitech-c922/?entry_path=category"
   },
   {
    "s": "express",
@@ -28906,13 +29161,13 @@
   },
   {
    "s": "express",
-   "n": "Disco Externo HDD WESTERN DIGITAL Elements 4TB USB 3.0 Tipo A Negro",
+   "n": "Cámara Web Logitech Brio 100 Negra",
    "p": "—",
    "c": "Juegos",
-   "pr": 780568.75,
+   "pr": 102017.5,
    "tr": null,
    "st": 1,
-   "u": "https://www.expressgame.com.ar/productos/disco-externo-hdd-western-digital-elements-4tb-usb-3-0-tipo-a-negro/?entry_path=category"
+   "u": "https://www.expressgame.com.ar/productos/camara-web-logitech-brio-100-negra/?entry_path=category"
   },
   {
    "s": "express",
@@ -28933,6 +29188,26 @@
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/disco-externo-ssd-sandisk-portable-2tb-usb-c-3-2-gen-2-800mb-s/?entry_path=category"
+  },
+  {
+   "s": "express",
+   "n": "Cámara Web Logitech MX BRIO",
+   "p": "—",
+   "c": "Juegos",
+   "pr": 552597.5,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.expressgame.com.ar/productos/camara-web-logitech-mx-brio/?entry_path=category"
+  },
+  {
+   "s": "express",
+   "n": "Cámara Web Logitech C920S",
+   "p": "—",
+   "c": "Juegos",
+   "pr": 236616.25,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.expressgame.com.ar/productos/camara-web-logitech-c920s/?entry_path=category"
   },
   {
    "s": "express",
@@ -28959,7 +29234,7 @@
    "n": "Disco Interno HDD WESTERN DIGITAL Blue 4TB 3.5\" SATA 3.0 5400rpm",
    "p": "—",
    "c": "Juegos",
-   "pr": 622317.7,
+   "pr": 620408.75,
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/disco-interno-hdd-western-digital-blue-4tb-3-5-sata-3-0-5400rpm/?entry_path=category"
@@ -28989,7 +29264,7 @@
    "n": "Cámara Web Redragon GW911 4K",
    "p": "—",
    "c": "Juegos",
-   "pr": 154163.75,
+   "pr": 165148.75,
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/camara-web-redragon-gw911-4k/?entry_path=category"
@@ -29019,10 +29294,30 @@
    "n": "Combo Teclado y Mouse Inalámbrico Logitech MK540 Negro",
    "p": "—",
    "c": "Juegos",
-   "pr": 109152.0,
+   "pr": 110857.5,
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/combo-teclado-y-mouse-inalambrico-logitech-mk540-negro/?entry_path=category"
+  },
+  {
+   "s": "express",
+   "n": "Combo Mouse y Mouse Pad Inalámbrico Redragon M601W",
+   "p": "—",
+   "c": "Juegos",
+   "pr": 40950.0,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.expressgame.com.ar/productos/combo-mouse-y-mouse-pad-inalambrico-redragon-m601w/?entry_path=category"
+  },
+  {
+   "s": "express",
+   "n": "Combo Teclado y Mouse Inalámbrico Logitech MK235 Negro",
+   "p": "—",
+   "c": "Juegos",
+   "pr": 53072.5,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.expressgame.com.ar/productos/combo-teclado-y-mouse-inalambrico-logitech-mk235-negro/?entry_path=category"
   },
   {
    "s": "express",
@@ -29033,6 +29328,26 @@
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/combo-teclado-y-mouse-logitech-inalambro-mk470-rosa-6zt3l/?entry_path=category"
+  },
+  {
+   "s": "express",
+   "n": "Combo Teclado Y Mouse Redragon S146",
+   "p": "—",
+   "c": "Juegos",
+   "pr": 128537.5,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.expressgame.com.ar/productos/combo-teclado-y-mouse-redragon-s146/?entry_path=category"
+  },
+  {
+   "s": "express",
+   "n": "Combo 4 en 1 Redragon S147",
+   "p": "—",
+   "c": "Juegos",
+   "pr": 132031.25,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.expressgame.com.ar/productos/combo-4-en-1-redragon-s147/?entry_path=category"
   },
   {
    "s": "express",
@@ -29156,6 +29471,16 @@
   },
   {
    "s": "express",
+   "n": "Combo Teclado y Mouse Inalámbrico Redrago S136",
+   "p": "—",
+   "c": "Juegos",
+   "pr": 164417.5,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.expressgame.com.ar/productos/combo-teclado-y-mouse-inalambrico-redrago-s136/?entry_path=category"
+  },
+  {
+   "s": "express",
    "n": "Combo Teros TE-4071N Teclado y Mouse Wireless 2.4 GHz Black",
    "p": "—",
    "c": "Juegos",
@@ -29263,6 +29588,26 @@
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/cable-corsair-icue-link-1x-600mm-con-conector-90-negro/?entry_path=category"
+  },
+  {
+   "s": "express",
+   "n": "Auriculares Redragon Ares H120 negro",
+   "p": "—",
+   "c": "Accesorios",
+   "pr": 45158.75,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.expressgame.com.ar/productos/auriculares-redragon-ares-h120-negro/?entry_path=category"
+  },
+  {
+   "s": "express",
+   "n": "Auriculares Redragon H541 Cragblade Negro",
+   "p": "—",
+   "c": "Accesorios",
+   "pr": 107607.5,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.expressgame.com.ar/productos/auriculares-redragon-h541-cragblade-negro/?entry_path=category"
   },
   {
    "s": "express",
@@ -29386,6 +29731,16 @@
   },
   {
    "s": "express",
+   "n": "Auriculares Logitech H390 USB C",
+   "p": "—",
+   "c": "Accesorios",
+   "pr": 88530.0,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.expressgame.com.ar/productos/auriculares-logitech-h390-usb-c/?entry_path=category"
+  },
+  {
+   "s": "express",
    "n": "Auriculares JBL Sense Lite Negro",
    "p": "—",
    "c": "Accesorios",
@@ -29436,6 +29791,16 @@
   },
   {
    "s": "express",
+   "n": "Auricular Redragon Cronus H211 RGB Negro",
+   "p": "—",
+   "c": "Accesorios",
+   "pr": 51853.75,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.expressgame.com.ar/productos/auricular-redragon-cronus-h211-rgb-negro/?entry_path=category"
+  },
+  {
+   "s": "express",
    "n": "Auriculares gaming CORSAIR HS65 Wireless carbón",
    "p": "—",
    "c": "Accesorios",
@@ -29476,13 +29841,23 @@
   },
   {
    "s": "express",
-   "n": "Auricular Redragon Zeus X H510 RGB Negro",
+   "n": "Auricular LOGITECH G335 Negro",
    "p": "—",
    "c": "Accesorios",
-   "pr": 176280.0,
+   "pr": 165295.0,
    "tr": null,
    "st": 1,
-   "u": "https://www.expressgame.com.ar/productos/auricular-redragon-zeus-x-h510-rgb-negro/?entry_path=category"
+   "u": "https://www.expressgame.com.ar/productos/auricular-logitech-g335-negro/?entry_path=category"
+  },
+  {
+   "s": "express",
+   "n": "Auricular Inalámbrico Logitech G321 Negro",
+   "p": "—",
+   "c": "Accesorios",
+   "pr": 230213.75,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.expressgame.com.ar/productos/auricular-inalambrico-logitech-g321-negro/?entry_path=category"
   },
   {
    "s": "express",
@@ -29493,16 +29868,6 @@
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/auricular-inalambrico-logitech-g522-blanco/?entry_path=category"
-  },
-  {
-   "s": "express",
-   "n": "Auricular LOGITECH H151 Negro",
-   "p": "—",
-   "c": "Accesorios",
-   "pr": 55510.0,
-   "tr": null,
-   "st": 1,
-   "u": "https://www.expressgame.com.ar/productos/auricular-logitech-h151-negro/?entry_path=category"
   },
   {
    "s": "express",
@@ -29533,6 +29898,16 @@
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/auricular-inalambrico-logitech-zone-2-es-negro/?entry_path=category"
+  },
+  {
+   "s": "express",
+   "n": "Auricular Inalámbrico Redragon Vibecore H610 Negro",
+   "p": "—",
+   "c": "Accesorios",
+   "pr": 112612.5,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.expressgame.com.ar/productos/auricular-inalambrico-redragon-vibecore-h610-negro/?entry_path=category"
   },
   {
    "s": "express",
@@ -29586,6 +29961,16 @@
   },
   {
    "s": "express",
+   "n": "Auricular LOGITECH H390 Negro",
+   "p": "—",
+   "c": "Accesorios",
+   "pr": 88530.0,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.expressgame.com.ar/productos/auricular-logitech-h390-negro/?entry_path=category"
+  },
+  {
+   "s": "express",
    "n": "Auricular Klip Xtreme Vincha Inalámbrico 25Hs plegable púrpura",
    "p": "—",
    "c": "Accesorios",
@@ -29626,6 +30011,26 @@
   },
   {
    "s": "express",
+   "n": "Auricular Inalámbrico Redragon IRE Pro H848 Azul",
+   "p": "—",
+   "c": "Accesorios",
+   "pr": 129187.5,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.expressgame.com.ar/productos/auricular-inalambrico-redragon-ire-pro-h848-azul/?entry_path=category"
+  },
+  {
+   "s": "express",
+   "n": "Auricular Inalámbrico Redragon Zeus Pro H510 Negro",
+   "p": "—",
+   "c": "Accesorios",
+   "pr": 214142.5,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.expressgame.com.ar/productos/auricular-inalambrico-redragon-zeus-pro-h510-negro/?entry_path=category"
+  },
+  {
+   "s": "express",
    "n": "Auricular Inalámbrico Logitech G325 Negro",
    "p": "—",
    "c": "Accesorios",
@@ -29639,7 +30044,7 @@
    "n": "Auricular Inalámbrico Logitech Zone 300 Negro",
    "p": "—",
    "c": "Accesorios",
-   "pr": 227971.8,
+   "pr": 227272.5,
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/auricular-inalambrico-logitech-zone-300-negro/?entry_path=category"
@@ -30443,6 +30848,16 @@
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/codigo-steam-5/?entry_path=category"
+  },
+  {
+   "s": "express",
+   "n": "PSN Card USA 100 USD",
+   "p": "—",
+   "c": "Juegos",
+   "pr": 325000.0,
+   "tr": null,
+   "st": 1,
+   "u": "https://www.expressgame.com.ar/productos/psn-card-usa-100-usd/?entry_path=category"
   },
   {
    "s": "express",
@@ -31503,16 +31918,6 @@
    "tr": null,
    "st": 1,
    "u": "https://www.expressgame.com.ar/productos/big-buck-hunter-arcade-ps4-usado/?entry_path=category"
-  },
-  {
-   "s": "express",
-   "n": "Mad Max Ps4 Usado",
-   "p": "PS4",
-   "c": "Juegos",
-   "pr": 26000.0,
-   "tr": null,
-   "st": 1,
-   "u": "https://www.expressgame.com.ar/productos/mad-max-ps4-usado/?entry_path=category"
   },
   {
    "s": "express",
@@ -35676,6 +36081,16 @@
   },
   {
    "s": "express",
+   "n": "Gabinete Cooler Master Elite 461 Mini Tower 3 Fans Tempered Glass Black s/Fuente",
+   "p": "—",
+   "c": "Juegos",
+   "pr": null,
+   "tr": null,
+   "st": 0,
+   "u": "https://www.expressgame.com.ar/productos/gabinete-cooler-master-elite-461-mini-tower-3-fans-tempered-glass-black-s-fuente/?entry_path=category"
+  },
+  {
+   "s": "express",
    "n": "Twisted Metal PS3 Usado",
    "p": "PS3",
    "c": "Juegos",
@@ -35846,6 +36261,16 @@
   },
   {
    "s": "express",
+   "n": "PlayStation Move Heroes PS3 Usado",
+   "p": "PS3",
+   "c": "Juegos",
+   "pr": null,
+   "tr": null,
+   "st": 0,
+   "u": "https://www.expressgame.com.ar/productos/playstation-move-heroes-ps3-usado-1hdht/?entry_path=category"
+  },
+  {
+   "s": "express",
    "n": "Alien Insolation PS4 Usado",
    "p": "PS4",
    "c": "Juegos",
@@ -35873,16 +36298,6 @@
    "tr": null,
    "st": 0,
    "u": "https://www.expressgame.com.ar/productos/tarjeta-sd-sandisk-extreme-pro-128gb-200mb-s-4k-1leax/?entry_path=category"
-  },
-  {
-   "s": "express",
-   "n": "Monitor Teros TE-3412G Gaming 34\" Curvo VA UWQHD (3440x1440) 180Hz 1ms c/ adap ARG",
-   "p": "—",
-   "c": "Juegos",
-   "pr": null,
-   "tr": null,
-   "st": 0,
-   "u": "https://www.expressgame.com.ar/productos/monitor-teros-te-3412g-gaming-34-curvo-va-uwqhd-3440x1440-180hz-1ms-c-adap-arg-1iled/?entry_path=category"
   },
   {
    "s": "express",
@@ -35953,6 +36368,16 @@
    "tr": null,
    "st": 0,
    "u": "https://www.expressgame.com.ar/productos/ai-top-qsfp-cable-1s1ho/?entry_path=category"
+  },
+  {
+   "s": "express",
+   "n": "Disco Interno HDD WESTERN DIGITAL Ultrastar DC HA340 12TB 3.5\" SATA 3.0 7200rpm",
+   "p": "—",
+   "c": "Juegos",
+   "pr": null,
+   "tr": null,
+   "st": 0,
+   "u": "https://www.expressgame.com.ar/productos/disco-interno-hdd-western-digital-ultrastar-dc-ha340-12tb-3-5-sata-3-0-7200rpm-1ys2t/?entry_path=category"
   },
   {
    "s": "express",
@@ -36146,6 +36571,16 @@
   },
   {
    "s": "express",
+   "n": "Teclado Bluettoth Logitech K250 Rosa",
+   "p": "—",
+   "c": "Juegos",
+   "pr": null,
+   "tr": null,
+   "st": 0,
+   "u": "https://www.expressgame.com.ar/productos/teclado-bluettoth-logitech-k250-rosa-1icwf/?entry_path=category"
+  },
+  {
+   "s": "express",
    "n": "Soporte para Monitor MSI MAG MT101DG Doble",
    "p": "—",
    "c": "Accesorios",
@@ -36243,6 +36678,16 @@
    "tr": null,
    "st": 0,
    "u": "https://www.expressgame.com.ar/productos/notebook-ideapad-slim-3-15-6-cel-n100-8-gb-128-ssdwin11-1uz17/?entry_path=category"
+  },
+  {
+   "s": "express",
+   "n": "Notebook Lenovo IdeaPad 16\", R5 5625, 8gb, 512sd , Win",
+   "p": "—",
+   "c": "Juegos",
+   "pr": null,
+   "tr": null,
+   "st": 0,
+   "u": "https://www.expressgame.com.ar/productos/notebook-lenovo-ideapad-16-r5-5625-8gb-512sd-win-1ndlq/?entry_path=category"
   },
   {
    "s": "express",
@@ -37196,16 +37641,6 @@
   },
   {
    "s": "express",
-   "n": "Mouse c/cable GENIUS Micro Traveler V2 Ruby",
-   "p": "—",
-   "c": "Accesorios",
-   "pr": null,
-   "tr": null,
-   "st": 0,
-   "u": "https://www.expressgame.com.ar/productos/mouse-c-cable-genius-micro-traveler-v2-ruby/?entry_path=category"
-  },
-  {
-   "s": "express",
    "n": "Mouse Inalámbrico GENIUS NX-8000S Negro",
    "p": "—",
    "c": "Juegos",
@@ -37293,6 +37728,16 @@
    "tr": null,
    "st": 0,
    "u": "https://www.expressgame.com.ar/productos/gabinete-cooler-master-q300l-v3-mini-tower-1-fan-140mm-tempered-glass-white-s-fuente/?entry_path=category"
+  },
+  {
+   "s": "express",
+   "n": "Disco Interno SSD LEXAR NF100 250GB 2.5” SATA III",
+   "p": "—",
+   "c": "Juegos",
+   "pr": null,
+   "tr": null,
+   "st": 0,
+   "u": "https://www.expressgame.com.ar/productos/disco-interno-ssd-lexar-nf100-250gb-2-5-sata-iii/?entry_path=category"
   },
   {
    "s": "express",
@@ -37406,6 +37851,16 @@
   },
   {
    "s": "express",
+   "n": "Motherboard GIGABYTE B850 EAGLE WIFI6E AM5 DDR5",
+   "p": "—",
+   "c": "Juegos",
+   "pr": null,
+   "tr": null,
+   "st": 0,
+   "u": "https://www.expressgame.com.ar/productos/motherboard-gigabyte-b850-eagle-wifi6e-am5-ddr5/?entry_path=category"
+  },
+  {
+   "s": "express",
    "n": "Water Cooler MSI MAG CORELIQUID A12 240 BLACK",
    "p": "—",
    "c": "Juegos",
@@ -37423,6 +37878,16 @@
    "tr": null,
    "st": 0,
    "u": "https://www.expressgame.com.ar/productos/water-cooler-msi-mag-coreliquid-a13-240-white/?entry_path=category"
+  },
+  {
+   "s": "express",
+   "n": "Water Cooler MSI MAG CORELIQUID A13 240 BLACK",
+   "p": "—",
+   "c": "Juegos",
+   "pr": null,
+   "tr": null,
+   "st": 0,
+   "u": "https://www.expressgame.com.ar/productos/water-cooler-msi-mag-coreliquid-a13-240-black/?entry_path=category"
   },
   {
    "s": "express",
@@ -37566,16 +38031,6 @@
   },
   {
    "s": "express",
-   "n": "Teclado Redragon Kumara K552 RGB Negro",
-   "p": "—",
-   "c": "Juegos",
-   "pr": null,
-   "tr": null,
-   "st": 0,
-   "u": "https://www.expressgame.com.ar/productos/teclado-redragon-kumara-k552-rgb-negro/?entry_path=category"
-  },
-  {
-   "s": "express",
    "n": "Teclado gamer CORSAIR GALLEON 100 SD RGB Mecánico Backlit RGB LED MLX Pulse Negro",
    "p": "—",
    "c": "Juegos",
@@ -37626,13 +38081,13 @@
   },
   {
    "s": "express",
-   "n": "Teclado Redragon Kumara 2 K552 Rainbow Negro",
+   "n": "Teclado gamer Corsair K70 CORE TKL RGB USB",
    "p": "—",
    "c": "Juegos",
    "pr": null,
    "tr": null,
    "st": 0,
-   "u": "https://www.expressgame.com.ar/productos/teclado-redragon-kumara-2-k552-rainbow-negro/?entry_path=category"
+   "u": "https://www.expressgame.com.ar/productos/teclado-gamer-corsair-k70-core-tkl-rgb-usb/?entry_path=category"
   },
   {
    "s": "express",
@@ -37683,16 +38138,6 @@
    "tr": null,
    "st": 0,
    "u": "https://www.expressgame.com.ar/productos/ups-sl-forza-interactiva-1500va-900w/?entry_path=category"
-  },
-  {
-   "s": "express",
-   "n": "Teclado Redragon Kumara K552 RBN Magnético Negro",
-   "p": "—",
-   "c": "Juegos",
-   "pr": null,
-   "tr": null,
-   "st": 0,
-   "u": "https://www.expressgame.com.ar/productos/teclado-redragon-kumara-k552-rbn-magnetico-negro/?entry_path=category"
   },
   {
    "s": "express",
@@ -37756,26 +38201,6 @@
   },
   {
    "s": "express",
-   "n": "Teclado Redragon Kumara K552 RGB Blanco",
-   "p": "—",
-   "c": "Juegos",
-   "pr": null,
-   "tr": null,
-   "st": 0,
-   "u": "https://www.expressgame.com.ar/productos/teclado-redragon-kumara-k552-rgb-blanco/?entry_path=category"
-  },
-  {
-   "s": "express",
-   "n": "Teclado c/Cable Logitech G213 Negro Switch Híbrido Español",
-   "p": "Switch",
-   "c": "Accesorios",
-   "pr": null,
-   "tr": null,
-   "st": 0,
-   "u": "https://www.expressgame.com.ar/productos/teclado-c-cable-logitech-g213-negro-switch-hibrido-espanol/?entry_path=category"
-  },
-  {
-   "s": "express",
    "n": "Teclado Inalámbrico Logitech K950 Negro",
    "p": "—",
    "c": "Juegos",
@@ -37806,16 +38231,6 @@
   },
   {
    "s": "express",
-   "n": "Teclado Redragon Dragonborn K630 Negro",
-   "p": "—",
-   "c": "Juegos",
-   "pr": null,
-   "tr": null,
-   "st": 0,
-   "u": "https://www.expressgame.com.ar/productos/teclado-redragon-dragonborn-k630-negro/?entry_path=category"
-  },
-  {
-   "s": "express",
    "n": "Teclado Redragon Horus RGB K619 Negro",
    "p": "—",
    "c": "Juegos",
@@ -37823,16 +38238,6 @@
    "tr": null,
    "st": 0,
    "u": "https://www.expressgame.com.ar/productos/teclado-redragon-horus-rgb-k619-negro/?entry_path=category"
-  },
-  {
-   "s": "express",
-   "n": "Teclado Redragon Fizz K617 Magnético Negro",
-   "p": "—",
-   "c": "Juegos",
-   "pr": null,
-   "tr": null,
-   "st": 0,
-   "u": "https://www.expressgame.com.ar/productos/teclado-redragon-fizz-k617-magnetico-negro/?entry_path=category"
   },
   {
    "s": "express",
@@ -37896,16 +38301,6 @@
   },
   {
    "s": "express",
-   "n": "Teclado Inalámbrico Redragon Horus K621 TKL Negro",
-   "p": "—",
-   "c": "Juegos",
-   "pr": null,
-   "tr": null,
-   "st": 0,
-   "u": "https://www.expressgame.com.ar/productos/teclado-inalambrico-redragon-horus-k621-tkl-negro/?entry_path=category"
-  },
-  {
-   "s": "express",
    "n": "Teclado Inalámbrico Redragon Horus RGB K618 Negro",
    "p": "—",
    "c": "Juegos",
@@ -37933,16 +38328,6 @@
    "tr": null,
    "st": 0,
    "u": "https://www.expressgame.com.ar/productos/teclado-inalambrico-logitech-k270-espanol/?entry_path=category"
-  },
-  {
-   "s": "express",
-   "n": "Teclado Inalámbrico Redragon Volcano Pro K526",
-   "p": "—",
-   "c": "Juegos",
-   "pr": null,
-   "tr": null,
-   "st": 0,
-   "u": "https://www.expressgame.com.ar/productos/teclado-inalambrico-redragon-volcano-pro-k526/?entry_path=category"
   },
   {
    "s": "express",
@@ -37993,16 +38378,6 @@
    "tr": null,
    "st": 0,
    "u": "https://www.expressgame.com.ar/productos/tarjeta-de-memoria-sandisk-microsdxc-256gb-uhs-i-card-c10-u3-100mb-for-nintendo-switch-mario-bros-edition/?entry_path=category"
-  },
-  {
-   "s": "express",
-   "n": "Tarjeta microSDXC Lexar 633x 32GB UHS-I C10 sin adaptador",
-   "p": "—",
-   "c": "Juegos",
-   "pr": null,
-   "tr": null,
-   "st": 0,
-   "u": "https://www.expressgame.com.ar/productos/tarjeta-microsdxc-lexar-633x-32gb-uhs-i-c10-sin-adaptador-1inop/?entry_path=category"
   },
   {
    "s": "express",
@@ -38286,6 +38661,16 @@
   },
   {
    "s": "express",
+   "n": "Tarjeta SILVER PLUS SDXC Lexar 128GB UHS-I",
+   "p": "—",
+   "c": "Juegos",
+   "pr": null,
+   "tr": null,
+   "st": 0,
+   "u": "https://www.expressgame.com.ar/productos/tarjeta-silver-plus-sdxc-lexar-128gb-uhs-i/?entry_path=category"
+  },
+  {
+   "s": "express",
    "n": "Tarjeta MicroSDXC SanDisk Extreme PRO 128GB UHS-I U3 V30 A2 200MB/s",
    "p": "—",
    "c": "Juegos",
@@ -38473,6 +38858,16 @@
    "tr": null,
    "st": 0,
    "u": "https://www.expressgame.com.ar/productos/procesador-intel-core-ultra-5-250kf-plus-4-2-ghz-36mb-lga1851/?entry_path=category"
+  },
+  {
+   "s": "express",
+   "n": "Protector Tensión FSP Forza 2200W 6 Tomas",
+   "p": "—",
+   "c": "Juegos",
+   "pr": null,
+   "tr": null,
+   "st": 0,
+   "u": "https://www.expressgame.com.ar/productos/protector-tension-fsp-forza-2200w-6-tomas/?entry_path=category"
   },
   {
    "s": "express",
@@ -39356,6 +39751,16 @@
   },
   {
    "s": "express",
+   "n": "Pen Drive SANDISK Cruzer Blade 128GB USB 2.0 Tipo A Negro",
+   "p": "—",
+   "c": "Juegos",
+   "pr": null,
+   "tr": null,
+   "st": 0,
+   "u": "https://www.expressgame.com.ar/productos/pen-drive-sandisk-cruzer-blade-128gb-usb-2-0-tipo-a-negro/?entry_path=category"
+  },
+  {
+   "s": "express",
    "n": "Pen Drive SANDISK Ultra Shift 32GB USB-A 3.2 Gen 1 Cattleya Orchid",
    "p": "—",
    "c": "Juegos",
@@ -39393,6 +39798,16 @@
    "tr": null,
    "st": 0,
    "u": "https://www.expressgame.com.ar/productos/pen-drive-sandisk-cruzer-blade-32gb-usb-2-0-tipo-a-azul/?entry_path=category"
+  },
+  {
+   "s": "express",
+   "n": "Pen Drive SANDISK Ultra Shift 32GB USB-A 3.2 Gen 1 Bachelor Button",
+   "p": "—",
+   "c": "Juegos",
+   "pr": null,
+   "tr": null,
+   "st": 0,
+   "u": "https://www.expressgame.com.ar/productos/pen-drive-sandisk-ultra-shift-32gb-usb-a-3-2-gen-1-bachelor-button/?entry_path=category"
   },
   {
    "s": "express",
@@ -39496,6 +39911,16 @@
   },
   {
    "s": "express",
+   "n": "Pen Drive SANDISK Ultra Shift 32GB USB-A 3.2 Gen 1 Black",
+   "p": "—",
+   "c": "Juegos",
+   "pr": null,
+   "tr": null,
+   "st": 0,
+   "u": "https://www.expressgame.com.ar/productos/pen-drive-sandisk-ultra-shift-32gb-usb-a-3-2-gen-1-black/?entry_path=category"
+  },
+  {
+   "s": "express",
    "n": "Pen Drive Lexar JumpDrive V40 32GB USB 2.0 Negro",
    "p": "—",
    "c": "Juegos",
@@ -39533,6 +39958,16 @@
    "tr": null,
    "st": 0,
    "u": "https://www.expressgame.com.ar/productos/pen-drive-kingston-datatraveler-kyson-64gb-usb-3-2-gen-1-tipo-a-gris/?entry_path=category"
+  },
+  {
+   "s": "express",
+   "n": "Pen Drive KINGSTON DataTraveler 70 64GB USB 3.2 Gen 1 Tipo C Negro",
+   "p": "—",
+   "c": "Juegos",
+   "pr": null,
+   "tr": null,
+   "st": 0,
+   "u": "https://www.expressgame.com.ar/productos/pen-drive-kingston-datatraveler-70-64gb-usb-3-2-gen-1-tipo-c-negro/?entry_path=category"
   },
   {
    "s": "express",
@@ -39643,16 +40078,6 @@
    "tr": null,
    "st": 0,
    "u": "https://www.expressgame.com.ar/productos/pen-drive-kingston-exodia-s-256gb-usb-3-2-gen1-neg/?entry_path=category"
-  },
-  {
-   "s": "express",
-   "n": "Palanca Logitech Driving Force Shifter para G29 y G920",
-   "p": "—",
-   "c": "Juegos",
-   "pr": null,
-   "tr": null,
-   "st": 0,
-   "u": "https://www.expressgame.com.ar/productos/palanca-logitech-driving-force-shifter-para-g29-y-g920/?entry_path=category"
   },
   {
    "s": "express",
@@ -39853,16 +40278,6 @@
    "tr": null,
    "st": 0,
    "u": "https://www.expressgame.com.ar/productos/notebook-lenovo-ideapad-slim-15-6-fhd-r7-5825u-16gb-ssd512g/?entry_path=category"
-  },
-  {
-   "s": "express",
-   "n": "Notebook Lenovo ThinkBook 16, CORE 5_210H, 8GB, 512SSD, FREEDOS",
-   "p": "—",
-   "c": "Juegos",
-   "pr": null,
-   "tr": null,
-   "st": 0,
-   "u": "https://www.expressgame.com.ar/productos/notebook-lenovo-thinkbook-16-core-5_210h-8gb-512ssd-freedos/?entry_path=category"
   },
   {
    "s": "express",
@@ -40096,6 +40511,16 @@
   },
   {
    "s": "express",
+   "n": "Notebook IdeaPad Slim 3 15.6\" R5, 8gb 512 ssd, win 11 home",
+   "p": "—",
+   "c": "Consolas",
+   "pr": null,
+   "tr": null,
+   "st": 0,
+   "u": "https://www.expressgame.com.ar/productos/notebook-ideapad-slim-3-15-6-r5-8gb-512-ssd-win-11-home-1u5ay/?entry_path=category"
+  },
+  {
+   "s": "express",
    "n": "Notebook Lenovo Thinkpad E16 R7 250 16G 512G FREEDOS 3YOS",
    "p": "—",
    "c": "Juegos",
@@ -40103,16 +40528,6 @@
    "tr": null,
    "st": 0,
    "u": "https://www.expressgame.com.ar/productos/notebook-lenovo-thinkpad-e16-r7-250-16g-512g-freedos-3yos-1jipv/?entry_path=category"
-  },
-  {
-   "s": "express",
-   "n": "Mouse c/Cable Logitech M100 Negro",
-   "p": "—",
-   "c": "Accesorios",
-   "pr": null,
-   "tr": null,
-   "st": 0,
-   "u": "https://www.expressgame.com.ar/productos/mouse-c-cable-logitech-m100-negro/?entry_path=category"
   },
   {
    "s": "express",
@@ -40186,6 +40601,26 @@
   },
   {
    "s": "express",
+   "n": "Notebook Lenovo V15 G4 R7 16G 512G Freedos",
+   "p": "—",
+   "c": "Juegos",
+   "pr": null,
+   "tr": null,
+   "st": 0,
+   "u": "https://www.expressgame.com.ar/productos/notebook-lenovo-v15-g4-r7-16g-512g-freedos-y9r3i/?entry_path=category"
+  },
+  {
+   "s": "express",
+   "n": "Mouse gamer CORSAIR MMO SCIMITAR ELITE Wireless SE, blanco",
+   "p": "—",
+   "c": "Juegos",
+   "pr": null,
+   "tr": null,
+   "st": 0,
+   "u": "https://www.expressgame.com.ar/productos/mouse-gamer-corsair-mmo-scimitar-elite-wireless-se-blanco/?entry_path=category"
+  },
+  {
+   "s": "express",
    "n": "Mouse gamer CORSAIR HARPOON RGB Wireless",
    "p": "—",
    "c": "Juegos",
@@ -40236,16 +40671,6 @@
   },
   {
    "s": "express",
-   "n": "Mouse c/Cable Logitech G203 Blanco",
-   "p": "—",
-   "c": "Accesorios",
-   "pr": null,
-   "tr": null,
-   "st": 0,
-   "u": "https://www.expressgame.com.ar/productos/mouse-c-cable-logitech-g203-blanco/?entry_path=category"
-  },
-  {
-   "s": "express",
    "n": "Mouse c/Cable HYPERX Pulsefire Core Negro",
    "p": "—",
    "c": "Accesorios",
@@ -40253,16 +40678,6 @@
    "tr": null,
    "st": 0,
    "u": "https://www.expressgame.com.ar/productos/mouse-c-cable-hyperx-pulsefire-core-negro/?entry_path=category"
-  },
-  {
-   "s": "express",
-   "n": "Mouse Redragon M711 Cobra Negro",
-   "p": "—",
-   "c": "Juegos",
-   "pr": null,
-   "tr": null,
-   "st": 0,
-   "u": "https://www.expressgame.com.ar/productos/mouse-redragon-m711-cobra-negro/?entry_path=category"
   },
   {
    "s": "express",
@@ -40286,26 +40701,6 @@
   },
   {
    "s": "express",
-   "n": "Mouse Pad Redragon Kunlun L",
-   "p": "—",
-   "c": "Juegos",
-   "pr": null,
-   "tr": null,
-   "st": 0,
-   "u": "https://www.expressgame.com.ar/productos/mouse-pad-redragon-kunlun-l/?entry_path=category"
-  },
-  {
-   "s": "express",
-   "n": "Mouse Pad Logitecg G240",
-   "p": "—",
-   "c": "Juegos",
-   "pr": null,
-   "tr": null,
-   "st": 0,
-   "u": "https://www.expressgame.com.ar/productos/mouse-pad-logitecg-g240/?entry_path=category"
-  },
-  {
-   "s": "express",
    "n": "Mouse Logitech M110 Negro",
    "p": "—",
    "c": "Juegos",
@@ -40326,16 +40721,6 @@
   },
   {
    "s": "express",
-   "n": "Mouse Inalámbrico Redragon K1ng Ultra M999",
-   "p": "—",
-   "c": "Juegos",
-   "pr": null,
-   "tr": null,
-   "st": 0,
-   "u": "https://www.expressgame.com.ar/productos/mouse-inalambrico-redragon-k1ng-ultra-m999/?entry_path=category"
-  },
-  {
-   "s": "express",
    "n": "Mouse Logitech G403 HERO Gaming Mouse",
    "p": "—",
    "c": "Juegos",
@@ -40343,26 +40728,6 @@
    "tr": null,
    "st": 0,
    "u": "https://www.expressgame.com.ar/productos/mouse-logitech-g403-hero-gaming-mouse/?entry_path=category"
-  },
-  {
-   "s": "express",
-   "n": "Mouse Redragon Centrophorus RGB M601",
-   "p": "—",
-   "c": "Juegos",
-   "pr": null,
-   "tr": null,
-   "st": 0,
-   "u": "https://www.expressgame.com.ar/productos/mouse-redragon-centrophorus-rgb-m601/?entry_path=category"
-  },
-  {
-   "s": "express",
-   "n": "Mouse Inalámbrico Redragon St4r Pro M917 Azul",
-   "p": "—",
-   "c": "Juegos",
-   "pr": null,
-   "tr": null,
-   "st": 0,
-   "u": "https://www.expressgame.com.ar/productos/mouse-inalambrico-redragon-st4r-pro-m917-azul/?entry_path=category"
   },
   {
    "s": "express",
@@ -40396,16 +40761,6 @@
   },
   {
    "s": "express",
-   "n": "Mouse Pad Logitech XL Gris",
-   "p": "—",
-   "c": "Juegos",
-   "pr": null,
-   "tr": null,
-   "st": 0,
-   "u": "https://www.expressgame.com.ar/productos/mouse-pad-logitech-xl-gris/?entry_path=category"
-  },
-  {
-   "s": "express",
    "n": "Mouse Redragon Cobra M711 Blanco",
    "p": "—",
    "c": "Juegos",
@@ -40413,26 +40768,6 @@
    "tr": null,
    "st": 0,
    "u": "https://www.expressgame.com.ar/productos/mouse-redragon-cobra-m711-blanco/?entry_path=category"
-  },
-  {
-   "s": "express",
-   "n": "Mouse Redragon Griffin M607 RGB Negro",
-   "p": "—",
-   "c": "Juegos",
-   "pr": null,
-   "tr": null,
-   "st": 0,
-   "u": "https://www.expressgame.com.ar/productos/mouse-redragon-griffin-m607-rgb-negro/?entry_path=category"
-  },
-  {
-   "s": "express",
-   "n": "Mouse Pad Redragon Flick XL PO32",
-   "p": "—",
-   "c": "Juegos",
-   "pr": null,
-   "tr": null,
-   "st": 0,
-   "u": "https://www.expressgame.com.ar/productos/mouse-pad-redragon-flick-xl-po32/?entry_path=category"
   },
   {
    "s": "express",
@@ -40466,6 +40801,16 @@
   },
   {
    "s": "express",
+   "n": "Mouse Inalámbrico Logitech Pebble 2 M350 Rosa",
+   "p": "—",
+   "c": "Juegos",
+   "pr": null,
+   "tr": null,
+   "st": 0,
+   "u": "https://www.expressgame.com.ar/productos/mouse-inalambrico-logitech-pebble-2-m350-rosa/?entry_path=category"
+  },
+  {
+   "s": "express",
    "n": "Mouse Inalámbrico Logitech Pebble 2 M350 Negro",
    "p": "—",
    "c": "Juegos",
@@ -40473,16 +40818,6 @@
    "tr": null,
    "st": 0,
    "u": "https://www.expressgame.com.ar/productos/mouse-inalambrico-logitech-pebble-2-m350-negro/?entry_path=category"
-  },
-  {
-   "s": "express",
-   "n": "Mouse Inalámbrico Redragon K1NG Pro M916 4K Negro",
-   "p": "—",
-   "c": "Juegos",
-   "pr": null,
-   "tr": null,
-   "st": 0,
-   "u": "https://www.expressgame.com.ar/productos/mouse-inalambrico-redragon-k1ng-pro-m916-4k-negro/?entry_path=category"
   },
   {
    "s": "express",
@@ -40516,16 +40851,6 @@
   },
   {
    "s": "express",
-   "n": "Mouse Inalámbrico Logitech G703 Lightspeed Negro",
-   "p": "—",
-   "c": "Juegos",
-   "pr": null,
-   "tr": null,
-   "st": 0,
-   "u": "https://www.expressgame.com.ar/productos/mouse-inalambrico-logitech-g703-lightspeed-negro/?entry_path=category"
-  },
-  {
-   "s": "express",
    "n": "Mouse Inalámbrico Logitech M190 Rojo",
    "p": "—",
    "c": "Juegos",
@@ -40553,16 +40878,6 @@
    "tr": null,
    "st": 0,
    "u": "https://www.expressgame.com.ar/productos/mouse-inalambrico-logitech-lift-negro/?entry_path=category"
-  },
-  {
-   "s": "express",
-   "n": "Mouse Inalámbrico Logitech M170 Rojo",
-   "p": "—",
-   "c": "Juegos",
-   "pr": null,
-   "tr": null,
-   "st": 0,
-   "u": "https://www.expressgame.com.ar/productos/mouse-inalambrico-logitech-m170-rojo/?entry_path=category"
   },
   {
    "s": "express",
@@ -41496,6 +41811,16 @@
   },
   {
    "s": "express",
+   "n": "Motherboard ASUS PRIME A620M-K AM5 DDR5",
+   "p": "—",
+   "c": "Juegos",
+   "pr": null,
+   "tr": null,
+   "st": 0,
+   "u": "https://www.expressgame.com.ar/productos/motherboard-asus-prime-a620m-k-am5-ddr5/?entry_path=category"
+  },
+  {
+   "s": "express",
    "n": "Motherboard ASUS PRIME B850M-A AM5 DDR5",
    "p": "—",
    "c": "Juegos",
@@ -41683,16 +42008,6 @@
    "tr": null,
    "st": 0,
    "u": "https://www.expressgame.com.ar/productos/mini-pc-msi-cubi-5-12m-intel-core-i5-1235u-barebone-s-ram-s-ssd-ficha-usa/?entry_path=category"
-  },
-  {
-   "s": "express",
-   "n": "Monitor AOC G2790VX 27\" VA FHD (1920 x 1080) 144Hz 1ms Gaming Ficha USA",
-   "p": "—",
-   "c": "Juegos",
-   "pr": null,
-   "tr": null,
-   "st": 0,
-   "u": "https://www.expressgame.com.ar/productos/monitor-aoc-g2790vx-27-va-fhd-1920-x-1080-144hz-1ms-gaming-ficha-usa/?entry_path=category"
   },
   {
    "s": "express",
@@ -41963,16 +42278,6 @@
    "tr": null,
    "st": 0,
    "u": "https://www.expressgame.com.ar/productos/memoria-ram-udimm-kingston-fury-beast-32gb-ddr4-3200mhz-cl16-1-35v-single-negro/?entry_path=category"
-  },
-  {
-   "s": "express",
-   "n": "Memoria Ram UDIMM KINGSTON Fury Beast 16GB DDR4 3200MHz CL16 1.35V Single Negro",
-   "p": "—",
-   "c": "Juegos",
-   "pr": null,
-   "tr": null,
-   "st": 0,
-   "u": "https://www.expressgame.com.ar/productos/memoria-ram-udimm-kingston-fury-beast-16gb-ddr4-3200mhz-cl16-1-35v-single-negro/?entry_path=category"
   },
   {
    "s": "express",
@@ -42446,6 +42751,16 @@
   },
   {
    "s": "express",
+   "n": "Memoria LEXAR SODIMM DDR4 16GB 3200MHz",
+   "p": "—",
+   "c": "Juegos",
+   "pr": null,
+   "tr": null,
+   "st": 0,
+   "u": "https://www.expressgame.com.ar/productos/memoria-lexar-sodimm-ddr4-16gb-3200mhz/?entry_path=category"
+  },
+  {
+   "s": "express",
    "n": "Memoria PC Fury DDR5 32GB 5200 Beast Negra",
    "p": "—",
    "c": "Juegos",
@@ -42566,26 +42881,6 @@
   },
   {
    "s": "express",
-   "n": "Joystick Redragon Saturn G807",
-   "p": "Saturn",
-   "c": "Accesorios",
-   "pr": null,
-   "tr": null,
-   "st": 0,
-   "u": "https://www.expressgame.com.ar/productos/joystick-redragon-saturn-g807/?entry_path=category"
-  },
-  {
-   "s": "express",
-   "n": "Joystick Inalàmbrico Redragon Darkflame G820",
-   "p": "—",
-   "c": "Accesorios",
-   "pr": null,
-   "tr": null,
-   "st": 0,
-   "u": "https://www.expressgame.com.ar/productos/joystick-inalambrico-redragon-darkflame-g820/?entry_path=category"
-  },
-  {
-   "s": "express",
    "n": "Hub Cudy / Domei 7 en 1 USB-C",
    "p": "—",
    "c": "Juegos",
@@ -42603,16 +42898,6 @@
    "tr": null,
    "st": 0,
    "u": "https://www.expressgame.com.ar/productos/joystick-corsair-scuf-envision-pro-pc-wireless-blanco/?entry_path=category"
-  },
-  {
-   "s": "express",
-   "n": "Joystick Inalámbrico Redragon Harrow G808 PRO V1",
-   "p": "—",
-   "c": "Accesorios",
-   "pr": null,
-   "tr": null,
-   "st": 0,
-   "u": "https://www.expressgame.com.ar/productos/joystick-inalambrico-redragon-harrow-g808-pro-v1/?entry_path=category"
   },
   {
    "s": "express",
@@ -43206,6 +43491,16 @@
   },
   {
    "s": "express",
+   "n": "Fuente Teros TE-7175N 750W 80 Plus Gold ATX Full Modular",
+   "p": "—",
+   "c": "Juegos",
+   "pr": null,
+   "tr": null,
+   "st": 0,
+   "u": "https://www.expressgame.com.ar/productos/fuente-teros-te-7175n-750w-80-plus-gold-atx-full-modular/?entry_path=category"
+  },
+  {
+   "s": "express",
    "n": "Fuente GIGABYTE P650SS 650W 80 PLUS Silver Blanca",
    "p": "—",
    "c": "Juegos",
@@ -43336,16 +43631,6 @@
   },
   {
    "s": "express",
-   "n": "Fuente Cooler Master Elite Gold 850W Full Modular 80 Plus",
-   "p": "—",
-   "c": "Juegos",
-   "pr": null,
-   "tr": null,
-   "st": 0,
-   "u": "https://www.expressgame.com.ar/productos/fuente-cooler-master-elite-gold-850w-full-modular-80-plus/?entry_path=category"
-  },
-  {
-   "s": "express",
    "n": "Fuente Cooler Master Elite Platinum 1000 Full Modular BL W-AR",
    "p": "—",
    "c": "Juegos",
@@ -43466,16 +43751,6 @@
   },
   {
    "s": "express",
-   "n": "Fuente Cooler Master Elite Gold 1000W Full Modular 80 Plus",
-   "p": "—",
-   "c": "Juegos",
-   "pr": null,
-   "tr": null,
-   "st": 0,
-   "u": "https://www.expressgame.com.ar/productos/fuente-cooler-master-elite-gold-1000w-full-modular-80-plus/?entry_path=category"
-  },
-  {
-   "s": "express",
    "n": "Fuente ASUS PRIME 750W BRONZE BLACK",
    "p": "—",
    "c": "Juegos",
@@ -43506,23 +43781,13 @@
   },
   {
    "s": "express",
-   "n": "Estructura para Simulador Redragon Cyclone",
+   "n": "Fuente ASUS TUF GAMING 1000W GOLD EVO",
    "p": "—",
    "c": "Juegos",
    "pr": null,
    "tr": null,
    "st": 0,
-   "u": "https://www.expressgame.com.ar/productos/estructura-para-simulador-redragon-cyclone/?entry_path=category"
-  },
-  {
-   "s": "express",
-   "n": "Estructura de Simulador Redragon Vortex",
-   "p": "—",
-   "c": "Juegos",
-   "pr": null,
-   "tr": null,
-   "st": 0,
-   "u": "https://www.expressgame.com.ar/productos/estructura-de-simulador-redragon-vortex/?entry_path=category"
+   "u": "https://www.expressgame.com.ar/productos/fuente-asus-tuf-gaming-1000w-gold-evo/?entry_path=category"
   },
   {
    "s": "express",
@@ -44196,6 +44461,16 @@
   },
   {
    "s": "express",
+   "n": "Disco Interno SSD ADATA XPG MARS 970 PLUS 1TB PCIe",
+   "p": "—",
+   "c": "Juegos",
+   "pr": null,
+   "tr": null,
+   "st": 0,
+   "u": "https://www.expressgame.com.ar/productos/disco-interno-ssd-adata-xpg-mars-970-plus-1tb-pcie/?entry_path=category"
+  },
+  {
+   "s": "express",
    "n": "Disco Interno SSD Sandisk Optimus 5100 1TB M.2 2280 NVMe PCIe 4.0 7100MB/s",
    "p": "—",
    "c": "Juegos",
@@ -44213,16 +44488,6 @@
    "tr": null,
    "st": 0,
    "u": "https://www.expressgame.com.ar/productos/disco-interno-ssd-biwin-nv7400-1t-m-2-2280-pcie-4-0-7450mb-s/?entry_path=category"
-  },
-  {
-   "s": "express",
-   "n": "Cámara Web Logitech C922",
-   "p": "—",
-   "c": "Juegos",
-   "pr": null,
-   "tr": null,
-   "st": 0,
-   "u": "https://www.expressgame.com.ar/productos/camara-web-logitech-c922/?entry_path=category"
   },
   {
    "s": "express",
@@ -44366,13 +44631,13 @@
   },
   {
    "s": "express",
-   "n": "Cámara Web Logitech Brio 100 Negra",
+   "n": "Disco Externo HDD WESTERN DIGITAL Elements 4TB USB 3.0 Tipo A Negro",
    "p": "—",
    "c": "Juegos",
    "pr": null,
    "tr": null,
    "st": 0,
-   "u": "https://www.expressgame.com.ar/productos/camara-web-logitech-brio-100-negra/?entry_path=category"
+   "u": "https://www.expressgame.com.ar/productos/disco-externo-hdd-western-digital-elements-4tb-usb-3-0-tipo-a-negro/?entry_path=category"
   },
   {
    "s": "express",
@@ -44423,26 +44688,6 @@
    "tr": null,
    "st": 0,
    "u": "https://www.expressgame.com.ar/productos/disco-externo-hdd-adata-ahv300-1tb-white-usb-3-2/?entry_path=category"
-  },
-  {
-   "s": "express",
-   "n": "Cámara Web Logitech MX BRIO",
-   "p": "—",
-   "c": "Juegos",
-   "pr": null,
-   "tr": null,
-   "st": 0,
-   "u": "https://www.expressgame.com.ar/productos/camara-web-logitech-mx-brio/?entry_path=category"
-  },
-  {
-   "s": "express",
-   "n": "Cámara Web Logitech C920S",
-   "p": "—",
-   "c": "Juegos",
-   "pr": null,
-   "tr": null,
-   "st": 0,
-   "u": "https://www.expressgame.com.ar/productos/camara-web-logitech-c920s/?entry_path=category"
   },
   {
    "s": "express",
@@ -44506,16 +44751,6 @@
   },
   {
    "s": "express",
-   "n": "Combo Mouse y Mouse Pad Inalámbrico Redragon M601W",
-   "p": "—",
-   "c": "Juegos",
-   "pr": null,
-   "tr": null,
-   "st": 0,
-   "u": "https://www.expressgame.com.ar/productos/combo-mouse-y-mouse-pad-inalambrico-redragon-m601w/?entry_path=category"
-  },
-  {
-   "s": "express",
    "n": "Combo Inalámbrico Logitech POP Icon Blanco",
    "p": "—",
    "c": "Juegos",
@@ -44523,16 +44758,6 @@
    "tr": null,
    "st": 0,
    "u": "https://www.expressgame.com.ar/productos/combo-inalambrico-logitech-pop-icon-blanco/?entry_path=category"
-  },
-  {
-   "s": "express",
-   "n": "Combo Teclado y Mouse Inalámbrico Logitech MK235 Negro",
-   "p": "—",
-   "c": "Juegos",
-   "pr": null,
-   "tr": null,
-   "st": 0,
-   "u": "https://www.expressgame.com.ar/productos/combo-teclado-y-mouse-inalambrico-logitech-mk235-negro/?entry_path=category"
   },
   {
    "s": "express",
@@ -44566,26 +44791,6 @@
   },
   {
    "s": "express",
-   "n": "Combo Teclado Y Mouse Redragon S146",
-   "p": "—",
-   "c": "Juegos",
-   "pr": null,
-   "tr": null,
-   "st": 0,
-   "u": "https://www.expressgame.com.ar/productos/combo-teclado-y-mouse-redragon-s146/?entry_path=category"
-  },
-  {
-   "s": "express",
-   "n": "Combo 4 en 1 Redragon S147",
-   "p": "—",
-   "c": "Juegos",
-   "pr": null,
-   "tr": null,
-   "st": 0,
-   "u": "https://www.expressgame.com.ar/productos/combo-4-en-1-redragon-s147/?entry_path=category"
-  },
-  {
-   "s": "express",
    "n": "Combo Teclado y Mouse Inalámbrico Logitech MK295 Negro",
    "p": "—",
    "c": "Juegos",
@@ -44593,16 +44798,6 @@
    "tr": null,
    "st": 0,
    "u": "https://www.expressgame.com.ar/productos/combo-teclado-y-mouse-inalambrico-logitech-mk295-negro/?entry_path=category"
-  },
-  {
-   "s": "express",
-   "n": "Combo Teclado y Mouse Inalámbrico Redrago S136",
-   "p": "—",
-   "c": "Juegos",
-   "pr": null,
-   "tr": null,
-   "st": 0,
-   "u": "https://www.expressgame.com.ar/productos/combo-teclado-y-mouse-inalambrico-redrago-s136/?entry_path=category"
   },
   {
    "s": "express",
@@ -44686,26 +44881,6 @@
   },
   {
    "s": "express",
-   "n": "Auriculares Redragon Ares H120 negro",
-   "p": "—",
-   "c": "Accesorios",
-   "pr": null,
-   "tr": null,
-   "st": 0,
-   "u": "https://www.expressgame.com.ar/productos/auriculares-redragon-ares-h120-negro/?entry_path=category"
-  },
-  {
-   "s": "express",
-   "n": "Auriculares Redragon H541 Cragblade Negro",
-   "p": "—",
-   "c": "Accesorios",
-   "pr": null,
-   "tr": null,
-   "st": 0,
-   "u": "https://www.expressgame.com.ar/productos/auriculares-redragon-h541-cragblade-negro/?entry_path=category"
-  },
-  {
-   "s": "express",
    "n": "Bateria FUB Forza sellada plomo acido 12v 7Ah",
    "p": "—",
    "c": "Juegos",
@@ -44776,16 +44951,6 @@
   },
   {
    "s": "express",
-   "n": "Auriculares Logitech H390 USB C",
-   "p": "—",
-   "c": "Accesorios",
-   "pr": null,
-   "tr": null,
-   "st": 0,
-   "u": "https://www.expressgame.com.ar/productos/auriculares-logitech-h390-usb-c/?entry_path=category"
-  },
-  {
-   "s": "express",
    "n": "Auriculares Inalámbricos HyperX Cloud Flight 2",
    "p": "—",
    "c": "Accesorios",
@@ -44793,16 +44958,6 @@
    "tr": null,
    "st": 0,
    "u": "https://www.expressgame.com.ar/productos/auriculares-inalambricos-hyperx-cloud-flight-2/?entry_path=category"
-  },
-  {
-   "s": "express",
-   "n": "Auricular Redragon Cronus H211 RGB Negro",
-   "p": "—",
-   "c": "Accesorios",
-   "pr": null,
-   "tr": null,
-   "st": 0,
-   "u": "https://www.expressgame.com.ar/productos/auricular-redragon-cronus-h211-rgb-negro/?entry_path=category"
   },
   {
    "s": "express",
@@ -44816,23 +44971,23 @@
   },
   {
    "s": "express",
-   "n": "Auricular LOGITECH G335 Negro",
+   "n": "Auricular Redragon Zeus X H510 RGB Negro",
    "p": "—",
    "c": "Accesorios",
    "pr": null,
    "tr": null,
    "st": 0,
-   "u": "https://www.expressgame.com.ar/productos/auricular-logitech-g335-negro/?entry_path=category"
+   "u": "https://www.expressgame.com.ar/productos/auricular-redragon-zeus-x-h510-rgb-negro/?entry_path=category"
   },
   {
    "s": "express",
-   "n": "Auricular Inalámbrico Logitech G321 Negro",
+   "n": "Auricular LOGITECH H151 Negro",
    "p": "—",
    "c": "Accesorios",
    "pr": null,
    "tr": null,
    "st": 0,
-   "u": "https://www.expressgame.com.ar/productos/auricular-inalambrico-logitech-g321-negro/?entry_path=category"
+   "u": "https://www.expressgame.com.ar/productos/auricular-logitech-h151-negro/?entry_path=category"
   },
   {
    "s": "express",
@@ -44853,16 +45008,6 @@
    "tr": null,
    "st": 0,
    "u": "https://www.expressgame.com.ar/productos/auricular-klip-xtreme-dynabuds-con-cancelacion-y/?entry_path=category"
-  },
-  {
-   "s": "express",
-   "n": "Auricular Inalámbrico Redragon Vibecore H610 Negro",
-   "p": "—",
-   "c": "Accesorios",
-   "pr": null,
-   "tr": null,
-   "st": 0,
-   "u": "https://www.expressgame.com.ar/productos/auricular-inalambrico-redragon-vibecore-h610-negro/?entry_path=category"
   },
   {
    "s": "express",
@@ -44916,16 +45061,6 @@
   },
   {
    "s": "express",
-   "n": "Auricular LOGITECH H390 Negro",
-   "p": "—",
-   "c": "Accesorios",
-   "pr": null,
-   "tr": null,
-   "st": 0,
-   "u": "https://www.expressgame.com.ar/productos/auricular-logitech-h390-negro/?entry_path=category"
-  },
-  {
-   "s": "express",
    "n": "Auricular LOGITECH PRO X Wireless Negro",
    "p": "—",
    "c": "Accesorios",
@@ -44973,26 +45108,6 @@
    "tr": null,
    "st": 0,
    "u": "https://www.expressgame.com.ar/productos/auricular-inalambrico-redragon-ire-pro-h848-negro/?entry_path=category"
-  },
-  {
-   "s": "express",
-   "n": "Auricular Inalámbrico Redragon IRE Pro H848 Azul",
-   "p": "—",
-   "c": "Accesorios",
-   "pr": null,
-   "tr": null,
-   "st": 0,
-   "u": "https://www.expressgame.com.ar/productos/auricular-inalambrico-redragon-ire-pro-h848-azul/?entry_path=category"
-  },
-  {
-   "s": "express",
-   "n": "Auricular Inalámbrico Redragon Zeus Pro H510 Negro",
-   "p": "—",
-   "c": "Accesorios",
-   "pr": null,
-   "tr": null,
-   "st": 0,
-   "u": "https://www.expressgame.com.ar/productos/auricular-inalambrico-redragon-zeus-pro-h510-negro/?entry_path=category"
   },
   {
    "s": "express",
@@ -49953,6 +50068,16 @@
    "tr": null,
    "st": 0,
    "u": "https://www.expressgame.com.ar/productos/middle-earth-shadow-of-mordor-ps4-usado/?entry_path=category"
+  },
+  {
+   "s": "express",
+   "n": "Mad Max Ps4 Usado",
+   "p": "PS4",
+   "c": "Juegos",
+   "pr": null,
+   "tr": null,
+   "st": 0,
+   "u": "https://www.expressgame.com.ar/productos/mad-max-ps4-usado/?entry_path=category"
   },
   {
    "s": "express",
@@ -59867,7 +59992,7 @@
    "pr": 216000.0,
    "tr": null,
    "st": 1,
-   "u": "https://retrofamily.com.ar/productos/actraiser-2-super-nintendo-snes-ntsc-u-cartucho-suelto-v2php/?entry_path=category"
+   "u": "https://retrofamily.com.ar/productos/actraiser-2-super-nintendo-snes-ntsc-u-cartucho-suelto-v2php/"
   },
   {
    "s": "retro",
@@ -59877,7 +60002,7 @@
    "pr": 261000.0,
    "tr": null,
    "st": 1,
-   "u": "https://retrofamily.com.ar/productos/advanced-dungeons-dragons-dragon-strike/?entry_path=category"
+   "u": "https://retrofamily.com.ar/productos/advanced-dungeons-dragons-dragon-strike/"
   },
   {
    "s": "retro",
@@ -59887,7 +60012,7 @@
    "pr": 54000.0,
    "tr": null,
    "st": 1,
-   "u": "https://retrofamily.com.ar/productos/advent-rising-xbox/?entry_path=category"
+   "u": "https://retrofamily.com.ar/productos/advent-rising-xbox/"
   },
   {
    "s": "retro",
@@ -59897,7 +60022,7 @@
    "pr": 108000.0,
    "tr": null,
    "st": 1,
-   "u": "https://retrofamily.com.ar/productos/adventures-of-tron-joystick/?entry_path=category"
+   "u": "https://retrofamily.com.ar/productos/adventures-of-tron-joystick/"
   },
   {
    "s": "retro",
@@ -59907,7 +60032,7 @@
    "pr": 144000.0,
    "tr": null,
    "st": 1,
-   "u": "https://retrofamily.com.ar/productos/aerostar-game-boy-ntsc-u-cartucho-suelto-1dyh5/?entry_path=category"
+   "u": "https://retrofamily.com.ar/productos/aerostar-game-boy-ntsc-u-cartucho-suelto-1dyh5/"
   },
   {
    "s": "retro",
@@ -59917,7 +60042,7 @@
    "pr": 90000.0,
    "tr": null,
    "st": 1,
-   "u": "https://retrofamily.com.ar/productos/Alien_3/?entry_path=category"
+   "u": "https://retrofamily.com.ar/productos/Alien_3/"
   },
   {
    "s": "retro",
@@ -59927,7 +60052,7 @@
    "pr": 72000.0,
    "tr": null,
    "st": 1,
-   "u": "https://retrofamily.com.ar/productos/alienfront-online-2kzck/?entry_path=category"
+   "u": "https://retrofamily.com.ar/productos/alienfront-online-2kzck/"
   },
   {
    "s": "retro",
@@ -59937,7 +60062,7 @@
    "pr": 54000.0,
    "tr": null,
    "st": 1,
-   "u": "https://retrofamily.com.ar/productos/altered-beast/?entry_path=category"
+   "u": "https://retrofamily.com.ar/productos/altered-beast/"
   },
   {
    "s": "retro",
@@ -59947,7 +60072,7 @@
    "pr": 90000.0,
    "tr": null,
    "st": 1,
-   "u": "https://retrofamily.com.ar/productos/animal-crossing-amiibo-festival-nintendo-wii-u-ntsc-u-cib-completo-1skzy/?entry_path=category"
+   "u": "https://retrofamily.com.ar/productos/animal-crossing-amiibo-festival-nintendo-wii-u-ntsc-u-cib-completo-1skzy/"
   },
   {
    "s": "retro",
@@ -59957,7 +60082,7 @@
    "pr": 54000.0,
    "tr": null,
    "st": 1,
-   "u": "https://retrofamily.com.ar/productos/arc-the-lad-ii-ps1-10rbt/?entry_path=category"
+   "u": "https://retrofamily.com.ar/productos/arc-the-lad-ii-ps1-10rbt/"
   },
   {
    "s": "retro",
@@ -59967,7 +60092,7 @@
    "pr": 72000.0,
    "tr": null,
    "st": 1,
-   "u": "https://retrofamily.com.ar/productos/arcade-classics-centipede-missile-command-pong-sega-genesis-81eii/?entry_path=category"
+   "u": "https://retrofamily.com.ar/productos/arcade-classics-centipede-missile-command-pong-sega-genesis-81eii/"
   },
   {
    "s": "retro",
@@ -59977,7 +60102,7 @@
    "pr": 180000.0,
    "tr": null,
    "st": 1,
-   "u": "https://retrofamily.com.ar/productos/arcuss-odyssey/?entry_path=category"
+   "u": "https://retrofamily.com.ar/productos/arcuss-odyssey/"
   },
   {
    "s": "retro",
@@ -59987,7 +60112,7 @@
    "pr": 216000.0,
    "tr": null,
    "st": 1,
-   "u": "https://retrofamily.com.ar/productos/army-men-gold-collectors-edition-ps1-usa-cib-completo-3-en-1-hi6zx/?entry_path=category"
+   "u": "https://retrofamily.com.ar/productos/army-men-gold-collectors-edition-ps1-usa-cib-completo-3-en-1-hi6zx/"
   },
   {
    "s": "retro",
@@ -59997,7 +60122,7 @@
    "pr": 54000.0,
    "tr": null,
    "st": 1,
-   "u": "https://retrofamily.com.ar/productos/army-of-two-the-devils-cartel-playstation-3-ps3-ntsc-u-cib-completo-1ln48/?entry_path=category"
+   "u": "https://retrofamily.com.ar/productos/army-of-two-the-devils-cartel-playstation-3-ps3-ntsc-u-cib-completo-1ln48/"
   },
   {
    "s": "retro",
@@ -60007,7 +60132,7 @@
    "pr": 216000.0,
    "tr": null,
    "st": 1,
-   "u": "https://retrofamily.com.ar/productos/asuras-wrath-playstation-3-ps3-ntsc-u-cib-completo-h5zxg/?entry_path=category"
+   "u": "https://retrofamily.com.ar/productos/asuras-wrath-playstation-3-ps3-ntsc-u-cib-completo-h5zxg/"
   },
   {
    "s": "retro",
@@ -60017,7 +60142,7 @@
    "pr": 600000.0,
    "tr": null,
    "st": 1,
-   "u": "https://retrofamily.com.ar/productos/atari-2600-heavy-sixer-1p08j/?entry_path=category"
+   "u": "https://retrofamily.com.ar/productos/atari-2600-heavy-sixer-1p08j/"
   },
   {
    "s": "retro",
@@ -60027,7 +60152,7 @@
    "pr": 72000.0,
    "tr": null,
    "st": 1,
-   "u": "https://retrofamily.com.ar/productos/athena-nes-ntsc-u-c-solo-cartucho-h41ig/?entry_path=category"
+   "u": "https://retrofamily.com.ar/productos/athena-nes-ntsc-u-c-solo-cartucho-h41ig/"
   },
   {
    "s": "retro",
@@ -60037,7 +60162,7 @@
    "pr": 36000.0,
    "tr": null,
    "st": 1,
-   "u": "https://retrofamily.com.ar/productos/atv-offroad-fury-3-playstation-2-ntsc-u-c-cib-completo-1lg4e/?entry_path=category"
+   "u": "https://retrofamily.com.ar/productos/atv-offroad-fury-3-playstation-2-ntsc-u-c-cib-completo-1lg4e/"
   },
   {
    "s": "retro",
@@ -60047,7 +60172,7 @@
    "pr": 72000.0,
    "tr": null,
    "st": 1,
-   "u": "https://retrofamily.com.ar/productos/avatar-the-game-sony-psp-ntsc-u-cib-completo-170uq/?entry_path=category"
+   "u": "https://retrofamily.com.ar/productos/avatar-the-game-sony-psp-ntsc-u-cib-completo-170uq/"
   },
   {
    "s": "retro",
@@ -60057,7 +60182,7 @@
    "pr": 81000.0,
    "tr": null,
    "st": 1,
-   "u": "https://retrofamily.com.ar/productos/empire-software-award-winners-gold-edition/?entry_path=category"
+   "u": "https://retrofamily.com.ar/productos/empire-software-award-winners-gold-edition/"
   },
   {
    "s": "retro",
@@ -60067,7 +60192,7 @@
    "pr": 108000.0,
    "tr": null,
    "st": 1,
-   "u": "https://retrofamily.com.ar/productos/axelay-super-famicom/?entry_path=category"
+   "u": "https://retrofamily.com.ar/productos/axelay-super-famicom/"
   },
   {
    "s": "retro",
@@ -60077,7 +60202,7 @@
    "pr": 36000.0,
    "tr": null,
    "st": 1,
-   "u": "https://retrofamily.com.ar/productos/Barbie_Horse/?entry_path=category"
+   "u": "https://retrofamily.com.ar/productos/Barbie_Horse/"
   },
   {
    "s": "retro",
@@ -60087,7 +60212,7 @@
    "pr": 40500.0,
    "tr": null,
    "st": 1,
-   "u": "https://retrofamily.com.ar/productos/Baribe_Supermodel/?entry_path=category"
+   "u": "https://retrofamily.com.ar/productos/Baribe_Supermodel/"
   },
   {
    "s": "retro",
@@ -60097,7 +60222,7 @@
    "pr": 60000.0,
    "tr": null,
    "st": 1,
-   "u": "https://retrofamily.com.ar/productos/base-carga-playstation-move-sony/?entry_path=category"
+   "u": "https://retrofamily.com.ar/productos/base-carga-playstation-move-sony/"
   },
   {
    "s": "retro",
@@ -60107,7 +60232,7 @@
    "pr": 72000.0,
    "tr": null,
    "st": 1,
-   "u": "https://retrofamily.com.ar/productos/battle-chess-15e03/?entry_path=category"
+   "u": "https://retrofamily.com.ar/productos/battle-chess-15e03/"
   },
   {
    "s": "retro",
@@ -60117,7 +60242,7 @@
    "pr": 36000.0,
    "tr": null,
    "st": 1,
-   "u": "https://retrofamily.com.ar/productos/battlefield-3-playstation-3-ps3-ntsc-u-cib-completo-12g6e/?entry_path=category"
+   "u": "https://retrofamily.com.ar/productos/battlefield-3-playstation-3-ps3-ntsc-u-cib-completo-12g6e/"
   },
   {
    "s": "retro",
@@ -60127,7 +60252,7 @@
    "pr": 36000.0,
    "tr": null,
    "st": 1,
-   "u": "https://retrofamily.com.ar/productos/battlefield-4-playstation-3-ps3-ntsc-u-cib-completo-1upui/?entry_path=category"
+   "u": "https://retrofamily.com.ar/productos/battlefield-4-playstation-3-ps3-ntsc-u-cib-completo-1upui/"
   },
   {
    "s": "retro",
@@ -60137,7 +60262,7 @@
    "pr": 36000.0,
    "tr": null,
    "st": 1,
-   "u": "https://retrofamily.com.ar/productos/battlefield-hardline-playstation-3-ps3-ntsc-u-cib-completo-156k2/?entry_path=category"
+   "u": "https://retrofamily.com.ar/productos/battlefield-hardline-playstation-3-ps3-ntsc-u-cib-completo-156k2/"
   },
   {
    "s": "retro",
@@ -60147,7 +60272,7 @@
    "pr": 36000.0,
    "tr": null,
    "st": 1,
-   "u": "https://retrofamily.com.ar/productos/bee-movie-game-s4207/?entry_path=category"
+   "u": "https://retrofamily.com.ar/productos/bee-movie-game-s4207/"
   },
   {
    "s": "retro",
@@ -60157,7 +60282,7 @@
    "pr": 72000.0,
    "tr": null,
    "st": 1,
-   "u": "https://retrofamily.com.ar/productos/ben-10-ultimate-alien-cosmic-destruction-favoritos-sony-psp-ntsc-u-cib-completo-1ht7j/?entry_path=category"
+   "u": "https://retrofamily.com.ar/productos/ben-10-ultimate-alien-cosmic-destruction-favoritos-sony-psp-ntsc-u-cib-completo-1ht7j/"
   },
   {
    "s": "retro",
@@ -60167,7 +60292,7 @@
    "pr": 54000.0,
    "tr": null,
    "st": 1,
-   "u": "https://retrofamily.com.ar/productos/biohazard-5-i6hbn/?entry_path=category"
+   "u": "https://retrofamily.com.ar/productos/biohazard-5-i6hbn/"
   },
   {
    "s": "retro",
@@ -60177,7 +60302,7 @@
    "pr": 54000.0,
    "tr": null,
    "st": 1,
-   "u": "https://retrofamily.com.ar/productos/biohazard-6-1is03/?entry_path=category"
+   "u": "https://retrofamily.com.ar/productos/biohazard-6-1is03/"
   },
   {
    "s": "retro",
@@ -60187,7 +60312,7 @@
    "pr": 216000.0,
    "tr": null,
    "st": 1,
-   "u": "https://retrofamily.com.ar/productos/biohazard-code-veronica-edicion-limitada-sega-dreamcast-ntsc-j-japon-cib-completo-aawqa/?entry_path=category"
+   "u": "https://retrofamily.com.ar/productos/biohazard-code-veronica-edicion-limitada-sega-dreamcast-ntsc-j-japon-cib-completo-aawqa/"
   },
   {
    "s": "retro",
@@ -60197,7 +60322,7 @@
    "pr": 144000.0,
    "tr": null,
    "st": 1,
-   "u": "https://retrofamily.com.ar/productos/biohazard-code-veronica-kanzenban-playstation-2-ps2-ntsc-j-japon-cib-completo-kbzm6/?entry_path=category"
+   "u": "https://retrofamily.com.ar/productos/biohazard-code-veronica-kanzenban-playstation-2-ps2-ntsc-j-japon-cib-completo-kbzm6/"
   },
   {
    "s": "retro",
@@ -60207,7 +60332,7 @@
    "pr": 108000.0,
    "tr": null,
    "st": 1,
-   "u": "https://retrofamily.com.ar/productos/biohazard-directors-cut-playstation-1-ps1-ntsc-j-japon-cib-completo-q3ztc/?entry_path=category"
+   "u": "https://retrofamily.com.ar/productos/biohazard-directors-cut-playstation-1-ps1-ntsc-j-japon-cib-completo-q3ztc/"
   },
   {
    "s": "retro",
@@ -60217,7 +60342,7 @@
    "pr": 54000.0,
    "tr": null,
    "st": 1,
-   "u": "https://retrofamily.com.ar/productos/bioshock-greatest-hits-playstation-3-ps3-ntsc-u-cib-completo-1on60/?entry_path=category"
+   "u": "https://retrofamily.com.ar/productos/bioshock-greatest-hits-playstation-3-ps3-ntsc-u-cib-completo-1on60/"
   },
   {
    "s": "retro",
@@ -60227,7 +60352,7 @@
    "pr": 126000.0,
    "tr": null,
    "st": 1,
-   "u": "https://retrofamily.com.ar/productos/black-thorne-super-famicom/?entry_path=category"
+   "u": "https://retrofamily.com.ar/productos/black-thorne-super-famicom/"
   },
   {
    "s": "retro",
@@ -60237,7 +60362,7 @@
    "pr": 54000.0,
    "tr": null,
    "st": 1,
-   "u": "https://retrofamily.com.ar/productos/blast-chamber-ps1-7t97f/?entry_path=category"
+   "u": "https://retrofamily.com.ar/productos/blast-chamber-ps1-7t97f/"
   },
   {
    "s": "retro",
@@ -60247,7 +60372,7 @@
    "pr": 54000.0,
    "tr": null,
    "st": 1,
-   "u": "https://retrofamily.com.ar/productos/blast-corps-2qsqs/?entry_path=category"
+   "u": "https://retrofamily.com.ar/productos/blast-corps-2qsqs/"
   },
   {
    "s": "retro",
@@ -60257,7 +60382,7 @@
    "pr": 27000.0,
    "tr": null,
    "st": 1,
-   "u": "https://retrofamily.com.ar/productos/blast-corps-japones/?entry_path=category"
+   "u": "https://retrofamily.com.ar/productos/blast-corps-japones/"
   },
   {
    "s": "retro",
@@ -60267,7 +60392,7 @@
    "pr": 180000.0,
    "tr": null,
    "st": 1,
-   "u": "https://retrofamily.com.ar/productos/blur-playstation-3-ps3-ntsc-u-cib-completo-ku1qn/?entry_path=category"
+   "u": "https://retrofamily.com.ar/productos/blur-playstation-3-ps3-ntsc-u-cib-completo-ku1qn/"
   },
   {
    "s": "retro",
@@ -60277,7 +60402,7 @@
    "pr": 80000.0,
    "tr": null,
    "st": 1,
-   "u": "https://retrofamily.com.ar/productos/bo-jackson-football-baseball-tiger/?entry_path=category"
+   "u": "https://retrofamily.com.ar/productos/bo-jackson-football-baseball-tiger/"
   },
   {
    "s": "retro",
@@ -60287,7 +60412,7 @@
    "pr": 81000.0,
    "tr": null,
    "st": 1,
-   "u": "https://retrofamily.com.ar/productos/body-blows/?entry_path=category"
+   "u": "https://retrofamily.com.ar/productos/body-blows/"
   },
   {
    "s": "retro",
@@ -60297,7 +60422,7 @@
    "pr": 27000.0,
    "tr": null,
    "st": 1,
-   "u": "https://retrofamily.com.ar/productos/bomberman-hero-japones/?entry_path=category"
+   "u": "https://retrofamily.com.ar/productos/bomberman-hero-japones/"
   },
   {
    "s": "retro",
@@ -60307,7 +60432,7 @@
    "pr": 54000.0,
    "tr": null,
    "st": 1,
-   "u": "https://retrofamily.com.ar/productos/Bomberman_Karts/?entry_path=category"
+   "u": "https://retrofamily.com.ar/productos/Bomberman_Karts/"
   },
   {
    "s": "retro",
@@ -60317,7 +60442,7 @@
    "pr": 72000.0,
    "tr": null,
    "st": 1,
-   "u": "https://retrofamily.com.ar/productos/Bounty_Sword/?entry_path=category"
+   "u": "https://retrofamily.com.ar/productos/Bounty_Sword/"
   },
   {
    "s": "retro",
@@ -60327,7 +60452,7 @@
    "pr": 72000.0,
    "tr": null,
    "st": 1,
-   "u": "https://retrofamily.com.ar/productos/breath-of-fire-iii-playstation-1-ps1-ntsc-j-japon-cib-completo-con-obi-1fzlq/?entry_path=category"
+   "u": "https://retrofamily.com.ar/productos/breath-of-fire-iii-playstation-1-ps1-ntsc-j-japon-cib-completo-con-obi-1fzlq/"
   },
   {
    "s": "retro",
@@ -60337,7 +60462,7 @@
    "pr": 72000.0,
    "tr": null,
    "st": 1,
-   "u": "https://retrofamily.com.ar/productos/brothers-in-arms-road-to-hill-30-xbox-ntsc-cib-completo-cou0v/?entry_path=category"
+   "u": "https://retrofamily.com.ar/productos/brothers-in-arms-road-to-hill-30-xbox-ntsc-cib-completo-cou0v/"
   },
   {
    "s": "retro",
@@ -60347,7 +60472,7 @@
    "pr": 36000.0,
    "tr": null,
    "st": 1,
-   "u": "https://retrofamily.com.ar/productos/call-of-duty-advanced-warfare-playstation-3-ps3-ntsc-u-cib-completo-z1ert/?entry_path=category"
+   "u": "https://retrofamily.com.ar/productos/call-of-duty-advanced-warfare-playstation-3-ps3-ntsc-u-cib-completo-z1ert/"
   },
   {
    "s": "retro",
@@ -60357,7 +60482,7 @@
    "pr": 36000.0,
    "tr": null,
    "st": 1,
-   "u": "https://retrofamily.com.ar/productos/call-of-duty-black-ops-ii-playstation-3-ps3-ntsc-u-cib-completo-tchmz/?entry_path=category"
+   "u": "https://retrofamily.com.ar/productos/call-of-duty-black-ops-ii-playstation-3-ps3-ntsc-u-cib-completo-tchmz/"
   },
   {
    "s": "retro",
@@ -61411,6 +61536,26 @@
   },
   {
    "s": "retro",
+   "n": "Game Boy Advance Negra (AGB-001) - Consola Nintendo (consola suelta, sin juego)",
+   "p": "Game Boy",
+   "c": "Consolas",
+   "pr": 290000.0,
+   "tr": null,
+   "st": 1,
+   "u": "https://retrofamily.com.ar/productos/game-boy-advance-negra-agb-001-consola-nintendo-consola-suelta-15h07/?entry_path=category"
+  },
+  {
+   "s": "retro",
+   "n": "Game Boy Color Amarilla (Dandelion) - Consola Nintendo NTSC-U (CIB completa + folletería, sin juego)",
+   "p": "Game Boy",
+   "c": "Consolas",
+   "pr": 600000.0,
+   "tr": null,
+   "st": 1,
+   "u": "https://retrofamily.com.ar/productos/game-boy-color-amarilla-dandelion-consola-nintendo-ntsc-u-cib-completa-folleteria-1fdnm/?entry_path=category"
+  },
+  {
+   "s": "retro",
    "n": "Game Boy Color Pokémon Edition (Pikachu & Pichu) - Nintendo NTSC-U (consola CIB completa)",
    "p": "Game Boy",
    "c": "Consolas",
@@ -61428,6 +61573,16 @@
    "tr": null,
    "st": 1,
    "u": "https://retrofamily.com.ar/productos/Gameboy_Pocket_MOD/?entry_path=category"
+  },
+  {
+   "s": "retro",
+   "n": "Game Boy Pocket Plateada - Consola Nintendo NTSC-U (unidad suelta, sin juego)",
+   "p": "Game Boy",
+   "c": "Consolas",
+   "pr": 200000.0,
+   "tr": null,
+   "st": 1,
+   "u": "https://retrofamily.com.ar/productos/game-boy-pocket-plateada-consola-sin-juego-73wqv/?entry_path=category"
   },
   {
    "s": "retro",
@@ -61738,16 +61893,6 @@
    "tr": null,
    "st": 1,
    "u": "https://retrofamily.com.ar/productos/hat-tick-hero-2-x10gh/?entry_path=category"
-  },
-  {
-   "s": "retro",
-   "n": "Heli-Battle CG-370 - Casio (juego portátil LCD)",
-   "p": "—",
-   "c": "Juegos",
-   "pr": 240000.0,
-   "tr": null,
-   "st": 1,
-   "u": "https://retrofamily.com.ar/productos/heli-battle-cg-370-casio-juego-portatil-lcd-1vpnw/?entry_path=category"
   },
   {
    "s": "retro",
@@ -76730,6 +76875,50 @@
    "tr": null,
    "st": 1,
    "u": "https://retrofamily.com.ar/productos/l-a-noire-playstation-3-ps3-ntsc-u-cib-completo-1678n/",
+   "t": "2026-11-28"
+  },
+  {
+   "s": "retro",
+   "n": "Game Boy Advance Negra (AGB-001) - Consola Nintendo (consola suelta, sin juego)",
+   "p": "Game Boy",
+   "c": "Consolas",
+   "pr": 290000.0,
+   "tr": null,
+   "st": 1,
+   "u": "https://retrofamily.com.ar/productos/Gameboy_Advance_SP/",
+   "t": "2026-11-28"
+  },
+  {
+   "s": "retro",
+   "n": "Game Boy Advance Negra (AGB-001) - Consola Nintendo (consola suelta, sin juego)",
+   "p": "Game Boy",
+   "c": "Consolas",
+   "pr": 290000.0,
+   "tr": null,
+   "st": 1,
+   "u": "https://retrofamily.com.ar/productos/gameboy-advance2/",
+   "t": "2026-11-28"
+  },
+  {
+   "s": "retro",
+   "n": "Game Boy Advance Negra (AGB-001) - Consola Nintendo (consola suelta, sin juego)",
+   "p": "Game Boy",
+   "c": "Consolas",
+   "pr": 290000.0,
+   "tr": null,
+   "st": 1,
+   "u": "https://retrofamily.com.ar/productos/game-boy-advance-white-loose/",
+   "t": "2026-11-28"
+  },
+  {
+   "s": "retro",
+   "n": "Submarine Battle CG-330 - Casio (juego portátil LCD, en caja con manual)",
+   "p": "—",
+   "c": "Juegos",
+   "pr": 300000.0,
+   "tr": null,
+   "st": 1,
+   "u": "https://retrofamily.com.ar/productos/heli-battle-cg-370-casio-juego-portatil-lcd-1vpnw/",
    "t": "2026-11-28"
   },
   {
